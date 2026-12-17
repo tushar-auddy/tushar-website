@@ -46,9 +46,6 @@ const JUMP_VELOCITY = -640;
 const START_SPEED = 380;
 const MAX_SPEED = 920;
 const HI_KEY = 'ta-dino-hi';
-const GAME_OVER_SOUND = '/sounds/game-over.wav';
-// jump.wav is already mixed down to 25% volume (iOS ignores the volume property).
-const JUMP_SOUND = '/sounds/jump.wav';
 
 const COLORS = { ink: '#243761', soft: '#9aa6c4', cloud: '#d3dbec', text: '#737c8e' };
 
@@ -120,15 +117,7 @@ export function DinoGame() {
     const runner = new Image();
     runner.src = assetPath(RUNNER_SRC);
     runner.onload = () => draw();
-    const gameOverSound = new Audio(assetPath(GAME_OVER_SOUND));
-    gameOverSound.preload = 'auto';
-    const jumpSound = new Audio(assetPath(JUMP_SOUND));
-    jumpSound.preload = 'auto';
-    const jump = () => {
-      vy = JUMP_VELOCITY;
-      jumpSound.currentTime = 0;
-      jumpSound.play().catch(() => {});
-    };
+    const jump = () => { vy = JUMP_VELOCITY; };
     const bamboo = new Image();
     bamboo.src = assetPath(BAMBOO_SRC);
     const samosa = Object.fromEntries(Object.entries(SAMOSA_SRC).map(([key, src]) => { const img = new Image(); img.src = assetPath(src); return [key, img]; })) as Record<keyof typeof SAMOSA_SRC, HTMLImageElement>;
@@ -178,7 +167,6 @@ export function DinoGame() {
     const onGround = () => y >= GROUND - RUNNER_H - 0.5;
 
     const reset = () => {
-      gameOverSound.pause();
       state = 'running';
       y = GROUND - RUNNER_H;
       vy = 0;
@@ -334,10 +322,6 @@ export function DinoGame() {
         tears = [];
         tearTimer = 0;
         puddle = 0;
-        // The game only runs after a key press or tap, so browsers allow this to play.
-        jumpSound.pause();
-        gameOverSound.currentTime = 0;
-        gameOverSound.play().catch(() => {});
         if (s > hi) { hi = s; writeHi(hi); }
       }
     };
@@ -432,7 +416,7 @@ export function DinoGame() {
     const wake = () => {
       if (!raf && !document.hidden && !paused) { last = performance.now(); raf = requestAnimationFrame(frame); }
     };
-    const pause = () => { if (!paused && state === 'running') announce('Game paused. Return to the game to continue.'); paused = true; fastFall = false; release(); cancelAnimationFrame(raf); raf = 0; jumpSound.pause(); gameOverSound.pause(); };
+    const pause = () => { if (!paused && state === 'running') announce('Game paused. Return to the game to continue.'); paused = true; fastFall = false; release(); cancelAnimationFrame(raf); raf = 0; };
     const resume = () => { const wasPaused = paused; paused = false; if (wasPaused && state === 'running') announce('Game resumed. Press space, Enter, up arrow, or tap to jump.'); wake(); };
     const onVisibility = () => { if (document.hidden) pause(); else resume(); };
 
@@ -467,8 +451,6 @@ export function DinoGame() {
 
     return () => {
       cancelAnimationFrame(raf);
-      gameOverSound.pause();
-      jumpSound.pause();
       [runner, bamboo, ...Object.values(samosa)].forEach(img => { img.onload = null; img.onerror = null; });
       observer.disconnect();
       window.removeEventListener('keydown', onKeyDown);
