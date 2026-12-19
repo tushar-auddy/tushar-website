@@ -216,12 +216,16 @@
       "MAPPA"
     ],
     "schema": {
-      "type": "BlogPosting"
+      "type": "BlogPosting",
+      "includeFaq": false
     },
     "seo": {
       "title": "Jujutsu Kaisen Season 4 Release: October 2027 Confirmed",
-      "description": "Jujutsu Kaisen Season 4, The Culling Game Part 2, premieres October 2027 in Japan, MAPPA confirmed at Jump Festa. Exact day and India streaming are still to come."
-    }
+      "description": "Jujutsu Kaisen Season 4, The Culling Game Part 2, premieres October 2027 in Japan, MAPPA confirmed at Jump Festa. Exact day and India streaming are still to come.",
+      "socialTitle": "Jujutsu Kaisen Season 4 Release: October 2027 Confirmed",
+      "socialDescription": "Jujutsu Kaisen Season 4, The Culling Game Part 2, premieres October 2027 in Japan, MAPPA confirmed at Jump Festa. Exact day and India streaming are still to come."
+    },
+    "modifiedAt": "2026-12-19T15:10:56.643Z"
   },
   {
     "slug": "masala-hot-chocolate-desi-spiced-twist-christmas",
