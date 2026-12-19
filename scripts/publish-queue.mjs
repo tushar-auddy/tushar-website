@@ -3,7 +3,10 @@
 // Queue format: one folder per article under queue/, containing
 //   article.json  { title, slug, category, excerpt, coverAlt, publishAt }
 //   body.md       Markdown body; "## " lines become headings
-//   cover.webp    Cover image (webp/png/jpg)
+//   cover.webp    Cover image (webp/png/jpg), or cover.webp.b64.txt holding
+//                 the same image base64-encoded as text. The text form can
+//                 be pushed through the GitHub App, which refuses binary
+//                 files, so no website upload or login is needed.
 //
 // When publishAt (ISO 8601 with timezone) has passed, the article is merged
 // into lib/published-articles.json and its cover copied to public/images/.
@@ -70,10 +73,22 @@ for (const folder of folders) {
   const coverFile = ['cover.webp', 'cover.png', 'cover.jpg', 'cover.jpeg']
     .map(name => path.join(folder, name))
     .find(file => fs.existsSync(file));
-  if (!coverFile) throw new Error(`${folder}: no cover image found`);
-  const coverName = `${meta.slug}${path.extname(coverFile).toLowerCase()}`;
+  const encodedCover = ['cover.webp.b64.txt', 'cover.png.b64.txt', 'cover.jpg.b64.txt']
+    .map(name => path.join(folder, name))
+    .find(file => fs.existsSync(file));
+  if (!coverFile && !encodedCover) throw new Error(`${folder}: no cover image found`);
+  const coverExt = coverFile
+    ? path.extname(coverFile).toLowerCase()
+    : `.${path.basename(encodedCover).split('.')[1]}`;
+  const coverName = `${meta.slug}${coverExt}`;
   fs.mkdirSync(imagesDir, { recursive: true });
-  fs.copyFileSync(coverFile, path.join(imagesDir, coverName));
+  if (coverFile) {
+    fs.copyFileSync(coverFile, path.join(imagesDir, coverName));
+  } else {
+    const base64 = fs.readFileSync(encodedCover, 'utf8').replace(/\s+/g, '');
+    fs.writeFileSync(path.join(imagesDir, coverName), Buffer.from(base64, 'base64'));
+    console.log(`Decoded cover from text: ${meta.slug}`);
+  }
   const body = fs.readFileSync(path.join(folder, 'body.md'), 'utf8').trim();
   const words = body.split(/\s+/).length;
   articles.unshift({
