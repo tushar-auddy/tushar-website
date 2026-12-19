@@ -8,6 +8,8 @@ However, that circle is still 10 months away.
 
 The official trailer, released by TOHO Animation after the Jump Festa stage, confirms that Season 4 will air in October 2027. MAPPA returns to animate the sequel, with Takeru Sato directing and Shota Goshozono, who directed Seasons 2 and 3, serving as chief director.
 
+Jump Festa also brought casting news: Ami Koshimizu joins as Hana Kurusu, and Miyuki Sawashiro voices Tenshi — Angel. For manga readers, those two names alone say a lot about where the Culling Game is heading, and how much of Gojo's fate now rests in their hands.
+
 That is the good news. The harder truth is what was not announced: there is still no exact premiere day, no episode count, and no confirmed India or international streaming date in the announcement.
 
 In other words, the question has changed. It is no longer "when will Season 4 come?" It is "can fans survive another 10 months of waiting?"
