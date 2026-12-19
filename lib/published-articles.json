@@ -265,12 +265,43 @@
     ],
     "status": "published",
     "schema": {
-      "type": "BlogPosting"
+      "type": "BlogPosting",
+      "includeFaq": true
     },
     "seo": {
-      "title": "Hot Chocolate, but Make It Desi: The Spiced Masala Twist Wit",
-      "description": "Cinnamon, cardamom, ginger and a pinch of black pepper turn plain hot chocolate into a blanket in a mug. The desi masala twist is the cozy drink of Christmas we"
-    }
+      "title": "Masala Hot Chocolate: The Desi Spiced Twist",
+      "description": "Cinnamon, cardamom, ginger and black pepper turn hot chocolate desi. Try this spiced masala hot chocolate recipe for two this Christmas week.",
+      "socialTitle": "Masala Hot Chocolate: The Desi Spiced Twist",
+      "socialDescription": "Cinnamon, cardamom, ginger and black pepper turn hot chocolate desi. Try this spiced masala hot chocolate recipe for two this Christmas week."
+    },
+    "keywords": {
+      "focus": "masala hot chocolate",
+      "related": [
+        "spiced hot chocolate",
+        "desi hot chocolate",
+        "Christmas drinks",
+        "cinnamon cardamom",
+        "winter recipe"
+      ]
+    },
+    "faq": [
+      {
+        "_key": "faq-1",
+        "question": "What spices go in masala hot chocolate?",
+        "answer": "Cinnamon, green cardamom, fresh ginger and a pinch of black pepper, warmed gently in milk with dark chocolate and cocoa."
+      },
+      {
+        "_key": "faq-2",
+        "question": "How many people does this masala hot chocolate recipe serve?",
+        "answer": "The recipe in this article makes masala hot chocolate for two, using 500 ml milk and 100 g dark chocolate."
+      },
+      {
+        "_key": "faq-3",
+        "question": "Should the milk boil for masala hot chocolate?",
+        "answer": "No. Heat the milk with the spices on a low flame until steaming and fragrant, about five minutes, without letting it boil hard."
+      }
+    ],
+    "modifiedAt": "2026-12-19T09:39:25.806Z"
   },
   {
     "slug": "whatsapp-zaps-snapchat-12-second-photos-vanish",
@@ -639,7 +670,7 @@
     "title": "97 Seconds That Nearly Broke Messi's Heart: Mbappé Scored Twice in Under Two Minutes and Almost Stole the Greatest Coronation in Football History",
     "excerpt": "For 80 minutes the 2022 World Cup final was Messi's coronation. Then Mbappé scored twice in 97 seconds and nearly stole the greatest night in football history.",
     "category": "Sports",
-    "image": "https://raw.githubusercontent.com/tushar-auddy/tushar-website/main/queue/messi-97-seconds-mbappe-nearly-stole-world-cup-coronation/cover.webp",
+    "image": "/images/messi-97-seconds-mbappe-nearly-stole-world-cup-coronation.webp",
     "imageAlt": "Messi with his hands on his head beside a giant hourglass holding the World Cup trophy with golden footballs pouring down, while Mbappé reaches in to grab the trophy.",
     "date": "2026-12-18T15:30:00.000Z",
     "readTime": "3 min read",
@@ -914,14 +945,14 @@
         "answer": "The final was played on 18 December 2022 at Lusail Stadium, where Argentina eventually beat France on penalties."
       }
     ],
-    "modifiedAt": "2026-12-19T12:30:00+05:30"
+    "modifiedAt": "2026-12-19T09:39:25.807Z"
   },
   {
     "slug": "meta-muse-india-launch-android-users-wait",
     "title": "Meta's AI Agent Has Landed in India, but It Forgot 90% of India: Muse Launches on iPhone and WhatsApp While Android Users Are Told to Wait",
     "excerpt": "Meta has launched Muse, its personal AI agent, in India on iPhone and WhatsApp, while Android users — over 90% of the market — are told to wait. Even the subscription price refuses to sit still.",
     "category": "Tech",
-    "image": "https://raw.githubusercontent.com/tushar-auddy/tushar-website/main/queue/meta-muse-india-launch-android-users-wait/cover.webp",
+    "image": "/images/meta-muse-india-launch-android-users-wait.webp",
     "imageAlt": "Four blank price tags of different sizes above three confused smartphones on a flat abstract background.",
     "date": "2026-12-18T11:10:00.000Z",
     "readTime": "4 min read",
@@ -1271,7 +1302,1147 @@
         "answer": "Not yet. Android users, who make up over 90% of India's smartphone market, have been told to wait."
       }
     ],
-    "modifiedAt": "2026-12-19T12:30:00+05:30"
+    "modifiedAt": "2026-12-19T09:39:25.809Z"
+  },
+  {
+    "slug": "messi-four-years-completing-football-18-december-2022",
+    "title": "Four Years After Completing Football, Messi Has Nothing Left to Prove: Why 18 December 2022 Means Even More After the Heartbreak of 2026",
+    "excerpt": "Four years ago today, Lionel Messi completed football at Lusail. After the heartbreak of the 2026 final and his international retirement, 18 December 2022 means even more now.",
+    "category": "Sports",
+    "image": "/images/messi-four-years-completing-football-18-december-2022.webp",
+    "imageAlt": "Lionel Messi in Argentina's striped number 10 jersey lifting the FIFA World Cup trophy against a flat sky-blue and white background with confetti, three gold stars and floodlights.",
+    "date": "2026-12-18T10:29:57.000Z",
+    "readTime": "4 min read",
+    "body": "Four years ago today, on 18 December 2022, Lionel Messi stood in Lusail Stadium with the World Cup in his hands and completed football. Argentina had beaten France 4-2 on penalties after a 3-3 draw that many fans still call the greatest World Cup final ever played, and a 36-year wait for an entire nation finally ended.\n\nHowever, anniversaries usually ask us to look backwards. This one feels different, because 2026 changed what that night means.\n\nThis summer, at 39, Messi captained Argentina to another World Cup final. He scored eight goals, provided four assists, became the first player to appear at six World Cups, and passed Miroslav Klose as the tournament's all-time top scorer. Nevertheless, Argentina lost 1-0 to Spain after extra time. Months later, he retired from international football, saying goodbye in a farewell win over Benin.\n\nIn other words, the story is truly over now. There will be no third final, no one more miracle, no final chapter still waiting to be written. And that is exactly why 18 December 2022 has grown larger, not smaller, with time.\n\n## 2022 Was Not a Dynasty. It Was an Alignment.\n\nFor years, Messi's career carried one cruel question. He had won everything with Barcelona, every individual honour imaginable, and yet the World Cup kept escaping him. He lost the 2014 final to Germany. He retired from Argentina in 2016, then returned. Every tournament after that felt like a countdown to heartbreak.\n\nWhat really gets the attention of fans now is how narrow the door was in Qatar. Argentina lost their opening match to Saudi Arabia. They survived the Netherlands on penalties. In the final, they led 2-0, watched Kylian Mbappé drag France back to 2-2 in 97 seconds, led again in extra time, and were pulled back to 3-3 in the 118th minute. Even on the night Messi completed football, football nearly refused to let him.\n\nThat is why 2026 matters. Messi came back four years older, produced another extraordinary tournament, reached another final, and still could not repeat it. The lesson is not that he failed. The lesson is that 2022 was never guaranteed, never repeatable, and never simply the natural reward for being the greatest. It was a once-in-history alignment of a genius, a team that would run through walls for him, a goalkeeper who refused to lose, and a few centimetres of luck at exactly the right moments.\n\n## The Debate Ended in Lusail\n\nBefore Qatar, the greatest-of-all-time debate always had an escape hatch. Pelé had three World Cups. Maradona had carried Argentina in 1986. Messi, for all his magic, had an empty space where the biggest trophy should have been.\n\nOn 18 December 2022, that escape hatch closed. Messi scored twice in the final, finished the tournament with seven goals, won the Golden Ball, and became the first player to win that award twice. More importantly, he did it as the emotional centre of a team that believed his dream was their own.\n\nFour years later, even a lost final cannot reopen that argument. If anything, 2026 strengthened it: at an age when most legends are commentators, Messi was still deciding World Cup semi-finals and carrying a nation to within one goal of glory.\n\nMessi has now left international football, and Argentina must learn to live without him. Fans will argue about successors, systems, and the next generation. Nevertheless, some dates do not belong to the future. They belong to memory.\n\n18 December 2022 is one of them. Four years on, it is no longer just the night Messi won the World Cup. It is the night football finally gave its greatest player the one thing it had withheld for sixteen years, and it did so in the most dramatic final the sport has ever seen.\n\nHe has nothing left to prove. He never will again.\n\nMore from the journal: [the 97 seconds that nearly stole Messi's coronation](https://tushar-auddy.github.io/tushar-website/journal/messi-97-seconds-mbappe-nearly-stole-world-cup-coronation/).",
+    "portableBody": [
+      {
+        "_key": "paragraph-1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-1-1",
+            "_type": "span",
+            "text": "Four years ago today, on 18 December 2022, Lionel Messi stood in Lusail Stadium with the World Cup in his hands and completed football. Argentina had beaten France 4-2 on penalties after a 3-3 draw that many fans still call the greatest World Cup final ever played, and a 36-year wait for an entire nation finally ended.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-2",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-2-1",
+            "_type": "span",
+            "text": "However, anniversaries usually ask us to look backwards. This one feels different, because 2026 changed what that night means.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-3",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-3-1",
+            "_type": "span",
+            "text": "This summer, at 39, Messi captained Argentina to another World Cup final. He scored eight goals, provided four assists, became the first player to appear at six World Cups, and passed Miroslav Klose as the tournament's all-time top scorer. Nevertheless, Argentina lost 1-0 to Spain after extra time. Months later, he retired from international football, saying goodbye in a farewell win over Benin.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-4",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-4-1",
+            "_type": "span",
+            "text": "In other words, the story is truly over now. There will be no third final, no one more miracle, no final chapter still waiting to be written. And that is exactly why 18 December 2022 has grown larger, not smaller, with time.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-5",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-5-1",
+            "_type": "span",
+            "text": "2022 Was Not a Dynasty. It Was an Alignment.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-6",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-6-1",
+            "_type": "span",
+            "text": "For years, Messi's career carried one cruel question. He had won everything with Barcelona, every individual honour imaginable, and yet the World Cup kept escaping him. He lost the 2014 final to Germany. He retired from Argentina in 2016, then returned. Every tournament after that felt like a countdown to heartbreak.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-7",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-7-1",
+            "_type": "span",
+            "text": "What really gets the attention of fans now is how narrow the door was in Qatar. Argentina lost their opening match to Saudi Arabia. They survived the Netherlands on penalties. In the final, they led 2-0, watched Kylian Mbappé drag France back to 2-2 in 97 seconds, led again in extra time, and were pulled back to 3-3 in the 118th minute. Even on the night Messi completed football, football nearly refused to let him.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-8",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-8-1",
+            "_type": "span",
+            "text": "That is why 2026 matters. Messi came back four years older, produced another extraordinary tournament, reached another final, and still could not repeat it. The lesson is not that he failed. The lesson is that 2022 was never guaranteed, never repeatable, and never simply the natural reward for being the greatest. It was a once-in-history alignment of a genius, a team that would run through walls for him, a goalkeeper who refused to lose, and a few centimetres of luck at exactly the right moments.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-9",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-9-1",
+            "_type": "span",
+            "text": "The Debate Ended in Lusail",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-10",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-10-1",
+            "_type": "span",
+            "text": "Before Qatar, the greatest-of-all-time debate always had an escape hatch. Pelé had three World Cups. Maradona had carried Argentina in 1986. Messi, for all his magic, had an empty space where the biggest trophy should have been.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-11",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-11-1",
+            "_type": "span",
+            "text": "On 18 December 2022, that escape hatch closed. Messi scored twice in the final, finished the tournament with seven goals, won the Golden Ball, and became the first player to win that award twice. More importantly, he did it as the emotional centre of a team that believed his dream was their own.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-12",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-12-1",
+            "_type": "span",
+            "text": "Four years later, even a lost final cannot reopen that argument. If anything, 2026 strengthened it: at an age when most legends are commentators, Messi was still deciding World Cup semi-finals and carrying a nation to within one goal of glory.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-13",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-13-1",
+            "_type": "span",
+            "text": "Messi has now left international football, and Argentina must learn to live without him. Fans will argue about successors, systems, and the next generation. Nevertheless, some dates do not belong to the future. They belong to memory.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-14",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-14-1",
+            "_type": "span",
+            "text": "18 December 2022 is one of them. Four years on, it is no longer just the night Messi won the World Cup. It is the night football finally gave its greatest player the one thing it had withheld for sixteen years, and it did so in the most dramatic final the sport has ever seen.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-15",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-15-1",
+            "_type": "span",
+            "text": "He has nothing left to prove. He never will again.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-16",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [
+          {
+            "_key": "link-16-2",
+            "_type": "link",
+            "href": "https://tushar-auddy.github.io/tushar-website/journal/messi-97-seconds-mbappe-nearly-stole-world-cup-coronation/"
+          }
+        ],
+        "children": [
+          {
+            "_key": "text-16-1",
+            "_type": "span",
+            "text": "More from the journal: ",
+            "marks": []
+          },
+          {
+            "_key": "text-16-2",
+            "_type": "span",
+            "text": "the 97 seconds that nearly stole Messi's coronation",
+            "marks": [
+              "link-16-2"
+            ]
+          },
+          {
+            "_key": "text-16-3",
+            "_type": "span",
+            "text": ".",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "status": "published",
+    "seo": {
+      "title": "Messi Completed Football Four Years Ago Today",
+      "description": "Four years after Messi lifted the World Cup on 18 December 2022, the heartbreak of 2026 makes Lusail mean even more. He has nothing left to prove.",
+      "socialTitle": "Messi Completed Football Four Years Ago Today",
+      "socialDescription": "Four years after Messi lifted the World Cup on 18 December 2022, the heartbreak of 2026 makes Lusail mean even more. He has nothing left to prove."
+    },
+    "keywords": {
+      "focus": "Messi completed football 18 December 2022",
+      "related": [
+        "Lionel Messi",
+        "Argentina",
+        "2022 World Cup",
+        "Lusail",
+        "football"
+      ]
+    },
+    "schema": {
+      "type": "BlogPosting",
+      "includeFaq": true
+    },
+    "faq": [
+      {
+        "_key": "faq-1",
+        "question": "When did Messi win the World Cup?",
+        "answer": "Lionel Messi won the World Cup with Argentina on 18 December 2022 at Lusail Stadium, beating France on penalties after a 3-3 draw."
+      }
+    ]
+  },
+  {
+    "slug": "jujutsu-kaisen-season-4-release-date-jump-festa",
+    "title": "Jujutsu Kaisen Season 4 Has No Release Date, and Fans Are Running Out of Patience: Tomorrow's Jump Festa Stage Could Finally Change Everything",
+    "excerpt": "Jujutsu Kaisen Season 4, The Culling Game Part 2, is in production at MAPPA but still has no release date. Tomorrow's Jump Festa stage could finally give fans the answer they have been waiting for.",
+    "category": "Entertainment",
+    "image": "/images/jujutsu-kaisen-season-4-release-date-jump-festa.webp",
+    "imageAlt": "Gojo Satoru and Ryomen Sukuna facing off either side of a cracked sealed cube, with blank calendar pages and an hourglass on a flat abstract background.",
+    "date": "2026-12-18T08:23:47.000Z",
+    "readTime": "4 min read",
+    "body": "In the history of modern anime, very few series have left their fans hanging in the middle of a war quite like *Jujutsu Kaisen*. Season 3 did not give us an ending. It gave us a battlefield, a sealed Gojo Satoru, a sister still waiting to be saved, and Yuji Itadori carrying more guilt than any teenager should ever have to carry.\n\nHowever, that is exactly where MAPPA left us in March. *Jujutsu Kaisen* Season 4, officially titled *The Culling Game Part 2*, is in production, but it still has no release date. Now, tomorrow's Jump Festa stage could finally give fans the one answer they have been begging for since the Season 3 finale.\n\n## Yuji's War Was Left Unfinished\n\nSeason 3 picked up after the Shibuya Incident, the night that changed Yuji forever. Kenjaku had launched the Culling Game, a nationwide battle royale across barrier colonies in Japan, and the surviving sorcerers were forced to split up with one desperate mission: gather points, change the rules, rescue Megumi's sister Tsumiki, and find a way to free Gojo from the Prison Realm.\n\nWe watched Yuji face Hiromi Higuruma in Tokyo Colony No. 1, Megumi survive Reggie Star in Tokyo Colony No. 2, and Yuta Okkotsu tear through the Sendai Colony in a finale that reminded everyone why he is considered the second-strongest sorcerer of the modern era.\n\nNevertheless, when the credits rolled, almost nothing was resolved. Gojo was still sealed. Tsumiki was still trapped inside the game. Angel, the mysterious sorcerer who could free Gojo, had only just entered the story. And Kenjaku, the man wearing Geto's face, was still smiling somewhere in the shadows.\n\nThat is not a cliffhanger. That is emotional torture, and *Jujutsu Kaisen* fans have been living with it for nearly nine months.\n\n## What Season 4 Must Deliver\n\nWhat really gets the attention of fans is that *The Culling Game Part 2* is not just another season. It is the bridge between the Culling Game and the final arc of Gege Akutami's story.\n\nSeason 3 adapted the manga up to around chapter 180, ending with Yuta's Sendai Colony battle. Part 2 is expected to continue from chapter 181 and carry the story toward the end of the Culling Game, setting the stage for the Shinjuku Showdown that manga readers have been warning anime-only fans about for years.\n\nThat means new colonies, new ancient sorcerers, and battles that manga readers already speak about in hushed tones. Hakari Kinji's fight with Kashimo is one of the most awaited clashes of the entire arc, while Choso, Maki, and Kenjaku himself all have major roles waiting for them.\n\nBut above every fight stands one question that has haunted this fandom since Shibuya: when is Gojo coming back? The strongest sorcerer alive has spent two seasons inside a box while his students bleed for him. Every episode without him makes his return feel less like a plot point and more like a promise the series owes its audience.\n\n## Tomorrow, MAPPA Owes Fans an Answer\n\nThe *Jujutsu Kaisen* stage at Jump Festa 2027 takes place tomorrow, Saturday, 19 December, at 11:55 AM IST, and fresh Season 4 updates have been officially confirmed for the panel. The Culling Game voice cast will be present, and the stage will look back at Season 3 before sharing the latest news on what comes next.\n\nFans are hoping for a trailer and a release window, and honestly, they have earned both. A teaser earlier this year confirmed the season is in production, but a teaser is not a date, and \"in production\" is not an answer a fandom can circle on a calendar.\n\nTo be clear, nothing has been promised. MAPPA has not announced a premiere date, and any specific month floating around social media right now is speculation, not confirmation. Tomorrow could bring a full trailer and a 2027 window, or it could bring only a key visual and another round of waiting.\n\nNevertheless, that uncertainty is exactly why tomorrow matters so much. *Jujutsu Kaisen* is one of the biggest anime on the planet, and its fans have shown extraordinary patience while Yuji's story sits frozen in the middle of its darkest arc.\n\nYuji once said he wants to die surrounded by people, to have a proper death. Right now, all fans want is a proper date. Tomorrow at Jump Festa, MAPPA finally has the chance to give them one.\n\nMore from the journal: [Avengers: Doomsday and Indian critics](https://tushar-auddy.github.io/tushar-website/journal/avengers-doomsday-indian-critics-robert-downey-jr-second-chance/), [Messi, Mbappé and the 97 seconds](https://tushar-auddy.github.io/tushar-website/journal/messi-97-seconds-mbappe-nearly-stole-world-cup-coronation/).",
+    "portableBody": [
+      {
+        "_key": "paragraph-1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-1-1",
+            "_type": "span",
+            "text": "In the history of modern anime, very few series have left their fans hanging in the middle of a war quite like ",
+            "marks": []
+          },
+          {
+            "_key": "text-1-2",
+            "_type": "span",
+            "text": "Jujutsu Kaisen",
+            "marks": [
+              "em"
+            ]
+          },
+          {
+            "_key": "text-1-3",
+            "_type": "span",
+            "text": ". Season 3 did not give us an ending. It gave us a battlefield, a sealed Gojo Satoru, a sister still waiting to be saved, and Yuji Itadori carrying more guilt than any teenager should ever have to carry.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-2",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-2-1",
+            "_type": "span",
+            "text": "However, that is exactly where MAPPA left us in March. ",
+            "marks": []
+          },
+          {
+            "_key": "text-2-2",
+            "_type": "span",
+            "text": "Jujutsu Kaisen",
+            "marks": [
+              "em"
+            ]
+          },
+          {
+            "_key": "text-2-3",
+            "_type": "span",
+            "text": " Season 4, officially titled ",
+            "marks": []
+          },
+          {
+            "_key": "text-2-4",
+            "_type": "span",
+            "text": "The Culling Game Part 2",
+            "marks": [
+              "em"
+            ]
+          },
+          {
+            "_key": "text-2-5",
+            "_type": "span",
+            "text": ", is in production, but it still has no release date. Now, tomorrow's Jump Festa stage could finally give fans the one answer they have been begging for since the Season 3 finale.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-3",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-3-1",
+            "_type": "span",
+            "text": "Yuji's War Was Left Unfinished",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-4",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-4-1",
+            "_type": "span",
+            "text": "Season 3 picked up after the Shibuya Incident, the night that changed Yuji forever. Kenjaku had launched the Culling Game, a nationwide battle royale across barrier colonies in Japan, and the surviving sorcerers were forced to split up with one desperate mission: gather points, change the rules, rescue Megumi's sister Tsumiki, and find a way to free Gojo from the Prison Realm.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-5",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-5-1",
+            "_type": "span",
+            "text": "We watched Yuji face Hiromi Higuruma in Tokyo Colony No. 1, Megumi survive Reggie Star in Tokyo Colony No. 2, and Yuta Okkotsu tear through the Sendai Colony in a finale that reminded everyone why he is considered the second-strongest sorcerer of the modern era.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-6",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-6-1",
+            "_type": "span",
+            "text": "Nevertheless, when the credits rolled, almost nothing was resolved. Gojo was still sealed. Tsumiki was still trapped inside the game. Angel, the mysterious sorcerer who could free Gojo, had only just entered the story. And Kenjaku, the man wearing Geto's face, was still smiling somewhere in the shadows.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-7",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-7-1",
+            "_type": "span",
+            "text": "That is not a cliffhanger. That is emotional torture, and ",
+            "marks": []
+          },
+          {
+            "_key": "text-7-2",
+            "_type": "span",
+            "text": "Jujutsu Kaisen",
+            "marks": [
+              "em"
+            ]
+          },
+          {
+            "_key": "text-7-3",
+            "_type": "span",
+            "text": " fans have been living with it for nearly nine months.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-8",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-8-1",
+            "_type": "span",
+            "text": "What Season 4 Must Deliver",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-9",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-9-1",
+            "_type": "span",
+            "text": "What really gets the attention of fans is that ",
+            "marks": []
+          },
+          {
+            "_key": "text-9-2",
+            "_type": "span",
+            "text": "The Culling Game Part 2",
+            "marks": [
+              "em"
+            ]
+          },
+          {
+            "_key": "text-9-3",
+            "_type": "span",
+            "text": " is not just another season. It is the bridge between the Culling Game and the final arc of Gege Akutami's story.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-10",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-10-1",
+            "_type": "span",
+            "text": "Season 3 adapted the manga up to around chapter 180, ending with Yuta's Sendai Colony battle. Part 2 is expected to continue from chapter 181 and carry the story toward the end of the Culling Game, setting the stage for the Shinjuku Showdown that manga readers have been warning anime-only fans about for years.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-11",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-11-1",
+            "_type": "span",
+            "text": "That means new colonies, new ancient sorcerers, and battles that manga readers already speak about in hushed tones. Hakari Kinji's fight with Kashimo is one of the most awaited clashes of the entire arc, while Choso, Maki, and Kenjaku himself all have major roles waiting for them.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-12",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-12-1",
+            "_type": "span",
+            "text": "But above every fight stands one question that has haunted this fandom since Shibuya: when is Gojo coming back? The strongest sorcerer alive has spent two seasons inside a box while his students bleed for him. Every episode without him makes his return feel less like a plot point and more like a promise the series owes its audience.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-13",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-13-1",
+            "_type": "span",
+            "text": "Tomorrow, MAPPA Owes Fans an Answer",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-14",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-14-1",
+            "_type": "span",
+            "text": "The ",
+            "marks": []
+          },
+          {
+            "_key": "text-14-2",
+            "_type": "span",
+            "text": "Jujutsu Kaisen",
+            "marks": [
+              "em"
+            ]
+          },
+          {
+            "_key": "text-14-3",
+            "_type": "span",
+            "text": " stage at Jump Festa 2027 takes place tomorrow, Saturday, 19 December, at 11:55 AM IST, and fresh Season 4 updates have been officially confirmed for the panel. The Culling Game voice cast will be present, and the stage will look back at Season 3 before sharing the latest news on what comes next.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-15",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-15-1",
+            "_type": "span",
+            "text": "Fans are hoping for a trailer and a release window, and honestly, they have earned both. A teaser earlier this year confirmed the season is in production, but a teaser is not a date, and \"in production\" is not an answer a fandom can circle on a calendar.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-16",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-16-1",
+            "_type": "span",
+            "text": "To be clear, nothing has been promised. MAPPA has not announced a premiere date, and any specific month floating around social media right now is speculation, not confirmation. Tomorrow could bring a full trailer and a 2027 window, or it could bring only a key visual and another round of waiting.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-17",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-17-1",
+            "_type": "span",
+            "text": "Nevertheless, that uncertainty is exactly why tomorrow matters so much. ",
+            "marks": []
+          },
+          {
+            "_key": "text-17-2",
+            "_type": "span",
+            "text": "Jujutsu Kaisen",
+            "marks": [
+              "em"
+            ]
+          },
+          {
+            "_key": "text-17-3",
+            "_type": "span",
+            "text": " is one of the biggest anime on the planet, and its fans have shown extraordinary patience while Yuji's story sits frozen in the middle of its darkest arc.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-18",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-18-1",
+            "_type": "span",
+            "text": "Yuji once said he wants to die surrounded by people, to have a proper death. Right now, all fans want is a proper date. Tomorrow at Jump Festa, MAPPA finally has the chance to give them one.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-19",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [
+          {
+            "_key": "link-19-2",
+            "_type": "link",
+            "href": "https://tushar-auddy.github.io/tushar-website/journal/avengers-doomsday-indian-critics-robert-downey-jr-second-chance/"
+          },
+          {
+            "_key": "link-19-4",
+            "_type": "link",
+            "href": "https://tushar-auddy.github.io/tushar-website/journal/messi-97-seconds-mbappe-nearly-stole-world-cup-coronation/"
+          }
+        ],
+        "children": [
+          {
+            "_key": "text-19-1",
+            "_type": "span",
+            "text": "More from the journal: ",
+            "marks": []
+          },
+          {
+            "_key": "text-19-2",
+            "_type": "span",
+            "text": "Avengers: Doomsday and Indian critics",
+            "marks": [
+              "link-19-2"
+            ]
+          },
+          {
+            "_key": "text-19-3",
+            "_type": "span",
+            "text": ", ",
+            "marks": []
+          },
+          {
+            "_key": "text-19-4",
+            "_type": "span",
+            "text": "Messi, Mbappé and the 97 seconds",
+            "marks": [
+              "link-19-4"
+            ]
+          },
+          {
+            "_key": "text-19-5",
+            "_type": "span",
+            "text": ".",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "status": "published",
+    "seo": {
+      "title": "Jujutsu Kaisen Season 4 Release Date: Jump Festa",
+      "description": "Jujutsu Kaisen Season 4, The Culling Game Part 2, is in production at MAPPA with no release date yet. Can Jump Festa finally give fans an answer?",
+      "socialTitle": "Jujutsu Kaisen Season 4 Release Date: Jump Festa",
+      "socialDescription": "Jujutsu Kaisen Season 4, The Culling Game Part 2, is in production at MAPPA with no release date yet. Can Jump Festa finally give fans an answer?"
+    },
+    "keywords": {
+      "focus": "Jujutsu Kaisen Season 4 release date",
+      "related": [
+        "Jujutsu Kaisen",
+        "The Culling Game Part 2",
+        "MAPPA",
+        "Jump Festa",
+        "Gojo",
+        "Sukuna",
+        "anime"
+      ]
+    },
+    "schema": {
+      "type": "NewsArticle",
+      "includeFaq": true
+    },
+    "faq": [
+      {
+        "_key": "faq-1",
+        "question": "Does Jujutsu Kaisen Season 4 have a release date?",
+        "answer": "No. Season 4, The Culling Game Part 2, is in production at MAPPA but still has no release date."
+      },
+      {
+        "_key": "faq-2",
+        "question": "What is Jujutsu Kaisen Season 4 called?",
+        "answer": "Season 4 is officially titled The Culling Game Part 2."
+      }
+    ]
+  },
+  {
+    "slug": "avengers-doomsday-indian-critics-robert-downey-jr-second-chance",
+    "title": "\"44% and Still Falling\": Avengers: Doomsday Is Now the MCU's Lowest-Rated Film, but Indian Critics Are Giving Robert Downey Jr. a Second Chance",
+    "excerpt": "Avengers: Doomsday has fallen to 44% on Rotten Tomatoes, the MCU's lowest score yet. But Indian critics are far kinder, praising Robert Downey Jr.'s Doctor Doom and the spectacle global critics call a template.",
+    "category": "Entertainment",
+    "image": "/images/avengers-doomsday-indian-critics-robert-downey-jr-second-chance.webp",
+    "imageAlt": "Doctor Doom in photorealistic green hooded armour in the foreground, with Avengers and X-Men heroes illustrated in 2D cartoon style behind him.",
+    "date": "2026-12-17T10:35:31.000Z",
+    "readTime": "4 min read",
+    "body": "Marvel Studios has survived disappointing reviews before, but *Avengers: Doomsday* was never supposed to become a cautionary tale. This was the film that brought Robert Downey Jr. back to the Marvel Cinematic Universe, reunited generations of heroes, and promised fans an event too massive to ignore.\n\nHowever, global critics have delivered a verdict that nobody at Marvel would have wanted to hear. *Avengers: Doomsday* is sitting at 44% on Rotten Tomatoes from 193 reviews, making it the lowest-rated film in MCU history. Yet, as the film opened in India a day before North America, Indian critics told a noticeably different story.\n\n## Indian Critics Saw the Spectacle, Global Critics Saw the Template\n\nThe first five Indian ratings averaged around 3.3 out of 5, a far kinder reception than the film's global critical score suggests. DNA awarded it 4 out of 5 and praised Downey Jr.'s Doctor Doom and the spectacle, even while calling the storytelling a template. Bollywood Hungama and Filmibeat both gave it 3.5 out of 5, acknowledging its shortcomings while highlighting the crowd-pleasing moments.\n\n123telugu was more restrained at 3 out of 5, calling it a decent watch that falls short of enormous expectations. India Today, meanwhile, gave the film 2.5 out of 5 and argued that it leans on Marvel's past and fan service more than genuine feeling.\n\nThat split is what makes the Indian reception so interesting. Indian critics are not pretending that *Doomsday* is a flawless masterpiece. They are simply more willing to forgive its crowded screenplay when the theatre erupts, the villain commands the screen, and nostalgia hits exactly where it is supposed to.\n\n## Robert Downey Jr. Is Carrying the Emotional Weight\n\nWhen Downey Jr. walked away from the MCU after *Avengers: Endgame*, fans believed they had witnessed the perfect farewell to Tony Stark. His return as Doctor Doom was therefore more than a casting announcement; it was Marvel asking its most loyal audience to trust the franchise one more time.\n\nThat trust appears to be working in India. Across the early reviews, the one point of near-universal praise is Downey Jr. himself. Critics who questioned the plot still found his Doom magnetic, menacing, and worthy of standing beside Thanos as one of Marvel's defining villains.\n\nIt is a familiar pattern for Indian audiences. Spectacle matters, but emotion matters more. A returning legend, a packed theatre, and one unforgettable entrance can sometimes achieve what a perfectly structured screenplay cannot.\n\nThe numbers already reflect that devotion. India pre-sold Rs 248.74 crore worth of tickets before the first show, proving that fans were never waiting for Rotten Tomatoes to decide whether *Doomsday* deserved their money.\n\n## The Real Fight Is Between Nostalgia and Storytelling\n\nWhat really gets the attention of fans is that both sides of this debate may be right. Global critics are correct to question a film that tries to juggle the Avengers, the Fantastic Four, the X-Men, multiple storylines, and years of nostalgia inside one enormous spectacle.\n\nIndian critics, however, are also correct to recognise what Marvel still does better than almost anyone else. When the heroes assemble, when the villain finally reveals himself, and when the audience realises that an entire childhood is standing on one screen, logic quietly takes a back seat to emotion.\n\nNevertheless, Marvel should be careful. A massive opening can hide a deeper problem, but it cannot solve it. If fans eventually feel that their nostalgia was used rather than honoured, the damage will not appear in the first weekend. It will appear when Marvel asks them to return for the next chapter.\n\nFor now, *Avengers: Doomsday* is living two lives at once. To global critics, it is the MCU's lowest-rated film. To many Indian critics and fans, it is still the event they waited years to experience.\n\nAnd perhaps that is the most Marvel story of all: the heroes may be divided, the reviews may be brutal, but when Robert Downey Jr. walks back into the frame, the audience still refuses to leave.\n\nMore from the journal: [Jujutsu Kaisen Season 4](https://tushar-auddy.github.io/tushar-website/journal/jujutsu-kaisen-season-4-release-date-jump-festa/).",
+    "portableBody": [
+      {
+        "_key": "paragraph-1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-1-1",
+            "_type": "span",
+            "text": "Marvel Studios has survived disappointing reviews before, but ",
+            "marks": []
+          },
+          {
+            "_key": "text-1-2",
+            "_type": "span",
+            "text": "Avengers: Doomsday",
+            "marks": [
+              "em"
+            ]
+          },
+          {
+            "_key": "text-1-3",
+            "_type": "span",
+            "text": " was never supposed to become a cautionary tale. This was the film that brought Robert Downey Jr. back to the Marvel Cinematic Universe, reunited generations of heroes, and promised fans an event too massive to ignore.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-2",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-2-1",
+            "_type": "span",
+            "text": "However, global critics have delivered a verdict that nobody at Marvel would have wanted to hear. ",
+            "marks": []
+          },
+          {
+            "_key": "text-2-2",
+            "_type": "span",
+            "text": "Avengers: Doomsday",
+            "marks": [
+              "em"
+            ]
+          },
+          {
+            "_key": "text-2-3",
+            "_type": "span",
+            "text": " is sitting at 44% on Rotten Tomatoes from 193 reviews, making it the lowest-rated film in MCU history. Yet, as the film opened in India a day before North America, Indian critics told a noticeably different story.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-3",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-3-1",
+            "_type": "span",
+            "text": "Indian Critics Saw the Spectacle, Global Critics Saw the Template",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-4",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-4-1",
+            "_type": "span",
+            "text": "The first five Indian ratings averaged around 3.3 out of 5, a far kinder reception than the film's global critical score suggests. DNA awarded it 4 out of 5 and praised Downey Jr.'s Doctor Doom and the spectacle, even while calling the storytelling a template. Bollywood Hungama and Filmibeat both gave it 3.5 out of 5, acknowledging its shortcomings while highlighting the crowd-pleasing moments.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-5",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-5-1",
+            "_type": "span",
+            "text": "123telugu was more restrained at 3 out of 5, calling it a decent watch that falls short of enormous expectations. India Today, meanwhile, gave the film 2.5 out of 5 and argued that it leans on Marvel's past and fan service more than genuine feeling.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-6",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-6-1",
+            "_type": "span",
+            "text": "That split is what makes the Indian reception so interesting. Indian critics are not pretending that ",
+            "marks": []
+          },
+          {
+            "_key": "text-6-2",
+            "_type": "span",
+            "text": "Doomsday",
+            "marks": [
+              "em"
+            ]
+          },
+          {
+            "_key": "text-6-3",
+            "_type": "span",
+            "text": " is a flawless masterpiece. They are simply more willing to forgive its crowded screenplay when the theatre erupts, the villain commands the screen, and nostalgia hits exactly where it is supposed to.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-7",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-7-1",
+            "_type": "span",
+            "text": "Robert Downey Jr. Is Carrying the Emotional Weight",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-8",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-8-1",
+            "_type": "span",
+            "text": "When Downey Jr. walked away from the MCU after ",
+            "marks": []
+          },
+          {
+            "_key": "text-8-2",
+            "_type": "span",
+            "text": "Avengers: Endgame",
+            "marks": [
+              "em"
+            ]
+          },
+          {
+            "_key": "text-8-3",
+            "_type": "span",
+            "text": ", fans believed they had witnessed the perfect farewell to Tony Stark. His return as Doctor Doom was therefore more than a casting announcement; it was Marvel asking its most loyal audience to trust the franchise one more time.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-9",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-9-1",
+            "_type": "span",
+            "text": "That trust appears to be working in India. Across the early reviews, the one point of near-universal praise is Downey Jr. himself. Critics who questioned the plot still found his Doom magnetic, menacing, and worthy of standing beside Thanos as one of Marvel's defining villains.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-10",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-10-1",
+            "_type": "span",
+            "text": "It is a familiar pattern for Indian audiences. Spectacle matters, but emotion matters more. A returning legend, a packed theatre, and one unforgettable entrance can sometimes achieve what a perfectly structured screenplay cannot.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-11",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-11-1",
+            "_type": "span",
+            "text": "The numbers already reflect that devotion. India pre-sold Rs 248.74 crore worth of tickets before the first show, proving that fans were never waiting for Rotten Tomatoes to decide whether ",
+            "marks": []
+          },
+          {
+            "_key": "text-11-2",
+            "_type": "span",
+            "text": "Doomsday",
+            "marks": [
+              "em"
+            ]
+          },
+          {
+            "_key": "text-11-3",
+            "_type": "span",
+            "text": " deserved their money.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-12",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-12-1",
+            "_type": "span",
+            "text": "The Real Fight Is Between Nostalgia and Storytelling",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-13",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-13-1",
+            "_type": "span",
+            "text": "What really gets the attention of fans is that both sides of this debate may be right. Global critics are correct to question a film that tries to juggle the Avengers, the Fantastic Four, the X-Men, multiple storylines, and years of nostalgia inside one enormous spectacle.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-14",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-14-1",
+            "_type": "span",
+            "text": "Indian critics, however, are also correct to recognise what Marvel still does better than almost anyone else. When the heroes assemble, when the villain finally reveals himself, and when the audience realises that an entire childhood is standing on one screen, logic quietly takes a back seat to emotion.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-15",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-15-1",
+            "_type": "span",
+            "text": "Nevertheless, Marvel should be careful. A massive opening can hide a deeper problem, but it cannot solve it. If fans eventually feel that their nostalgia was used rather than honoured, the damage will not appear in the first weekend. It will appear when Marvel asks them to return for the next chapter.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-16",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-16-1",
+            "_type": "span",
+            "text": "For now, ",
+            "marks": []
+          },
+          {
+            "_key": "text-16-2",
+            "_type": "span",
+            "text": "Avengers: Doomsday",
+            "marks": [
+              "em"
+            ]
+          },
+          {
+            "_key": "text-16-3",
+            "_type": "span",
+            "text": " is living two lives at once. To global critics, it is the MCU's lowest-rated film. To many Indian critics and fans, it is still the event they waited years to experience.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-17",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "text-17-1",
+            "_type": "span",
+            "text": "And perhaps that is the most Marvel story of all: the heroes may be divided, the reviews may be brutal, but when Robert Downey Jr. walks back into the frame, the audience still refuses to leave.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "paragraph-18",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [
+          {
+            "_key": "link-18-2",
+            "_type": "link",
+            "href": "https://tushar-auddy.github.io/tushar-website/journal/jujutsu-kaisen-season-4-release-date-jump-festa/"
+          }
+        ],
+        "children": [
+          {
+            "_key": "text-18-1",
+            "_type": "span",
+            "text": "More from the journal: ",
+            "marks": []
+          },
+          {
+            "_key": "text-18-2",
+            "_type": "span",
+            "text": "Jujutsu Kaisen Season 4",
+            "marks": [
+              "link-18-2"
+            ]
+          },
+          {
+            "_key": "text-18-3",
+            "_type": "span",
+            "text": ".",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "status": "published",
+    "seo": {
+      "title": "Avengers: Doomsday at 44%: Indian Critics Differ",
+      "description": "Avengers: Doomsday sits at 44% on Rotten Tomatoes, yet Indian critics average 3.3/5 and praise Robert Downey Jr.'s Doctor Doom. Why the split?",
+      "socialTitle": "Avengers: Doomsday at 44%: Indian Critics Differ",
+      "socialDescription": "Avengers: Doomsday sits at 44% on Rotten Tomatoes, yet Indian critics average 3.3/5 and praise Robert Downey Jr.'s Doctor Doom. Why the split?"
+    },
+    "keywords": {
+      "focus": "Avengers Doomsday Rotten Tomatoes score",
+      "related": [
+        "Avengers: Doomsday",
+        "Robert Downey Jr.",
+        "Doctor Doom",
+        "Marvel",
+        "MCU",
+        "Indian critics",
+        "Rotten Tomatoes"
+      ]
+    },
+    "schema": {
+      "type": "NewsArticle",
+      "includeFaq": true
+    },
+    "faq": [
+      {
+        "_key": "faq-1",
+        "question": "What is Avengers: Doomsday's Rotten Tomatoes score?",
+        "answer": "The film is sitting at 44% on Rotten Tomatoes, described in this article as the lowest-rated film in MCU history."
+      },
+      {
+        "_key": "faq-2",
+        "question": "How did Indian critics rate Avengers: Doomsday?",
+        "answer": "The first five Indian ratings averaged around 3.3 out of 5, with particular praise for Robert Downey Jr.'s Doctor Doom."
+      }
+    ]
   },
   {
     "slug": "bluesky-launches-saved-post-feature",
