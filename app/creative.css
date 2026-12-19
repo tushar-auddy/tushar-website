@@ -64,10 +64,10 @@
 .curiosity-heading h2>span{font-family:var(--font-handwritten),cursive;color:#c2d0ed;font-size:1.15em}
 .curiosity-heading>.eyebrow{color:#a9b9da}
 .curiosity-heading>p{color:#a0b0d0;font-size:11px;line-height:1.9;margin:0 0 2px}
-.topic-index{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid #ffffff29;position:relative}
+.topic-index{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #ffffff29;position:relative}
 .topic-link{position:relative;padding:25px 23px 27px;overflow:hidden;min-height:192px;border-right:1px solid #ffffff29;transition:background .25s}
 .topic-link:first-child{padding-left:0}
-.topic-link:last-child{border-right:0}
+.topic-link:nth-child(3n){border-right:0}.topic-link:nth-child(-n+3){border-bottom:1px solid #ffffff29}
 .topic-top{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:2}
 .topic-top>span{text-transform:uppercase;font-size:8px;letter-spacing:1.1px;color:#aebfdf}
 .topic-top svg{width:17px;transition:transform .25s}

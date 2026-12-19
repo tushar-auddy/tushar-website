@@ -1,12 +1,14 @@
 import publishedArticles from './published-articles.json';
 import type { OnlineArticle } from './content';
-export type Category = 'Politics' | 'Lifestyle' | 'Entertainment' | 'Sports' | 'Personal notes';
+export type Category = 'Politics' | 'Lifestyle' | 'Entertainment' | 'Sports' | 'Tech' | 'Personal notes';
 export type Article = { slug: string; title: string; excerpt: string; category: Category; image: string; imageAlt?: string; date: string; readTime: string; body: string; sample?: boolean; status?: 'draft' | 'published' };
-export const categories: Category[] = ['Politics', 'Lifestyle', 'Entertainment', 'Sports', 'Personal notes'];
+export const categories: Category[] = ['Politics', 'Lifestyle', 'Entertainment', 'Sports', 'Tech', 'Personal notes'];
 // Older CMS posts published before a category existed are shown under their
 // proper category on the site, without needing a CMS edit.
 export const categoryOverrides: Record<string, Category> = {
   'messi-four-years-completing-football-18-december-2022': 'Sports',
+  'bluesky-launches-saved-post-feature': 'Tech',
+  'google-photos-adds-conversational-ai-editing': 'Tech',
 };
 export const articles = (publishedArticles as OnlineArticle[]).slice().sort((a,b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
 export const storageKey = 'tushar-writing-room-v1';
