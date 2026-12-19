@@ -10,7 +10,10 @@ export function PublishedReader({ initialArticle }: { initialArticle: OnlineArti
   const controller = new AbortController();
   fetchPublishedArticles(controller.signal).then(items => {
    const current = items.find(item => item.slug === initialArticle.slug);
-   setArticle(current || null);
+   // Articles published through GitHub are bundled with the site and are not
+   // in the CMS, so a missing CMS copy must not hide them. The CMS version
+   // still wins when it exists, so CMS edits keep showing.
+   setArticle(current || initialArticle);
   }).catch(() => {});
   return () => controller.abort();
  }, [initialArticle.slug]);
