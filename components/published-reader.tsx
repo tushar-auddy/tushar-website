@@ -13,7 +13,7 @@ export function PublishedReader({ initialArticle }: { initialArticle: OnlineArti
    // Articles published through GitHub are bundled with the site and are not
    // in the CMS, so a missing CMS copy must not hide them. The CMS version
    // still wins when it exists, so CMS edits keep showing.
-   setArticle(current || initialArticle);
+   setArticle(current ? {...current, online: false, category: initialArticle.category, image: initialArticle.image, imageAlt: initialArticle.imageAlt, seo: initialArticle.seo || current.seo, keywords: initialArticle.keywords || current.keywords, schema: initialArticle.schema || current.schema, faq: initialArticle.faq || current.faq, modifiedAt: initialArticle.modifiedAt || current.modifiedAt} : initialArticle);
   }).catch(() => {});
   return () => controller.abort();
  }, [initialArticle.slug]);

@@ -10,7 +10,7 @@ export function PortableBody({ blocks }: { blocks: TextBlock[] }) {
    else if (mark === 'em') text = <em>{text}</em>;
    else {
     const link = block.markDefs?.find(def => def._key === mark && def._type === 'link');
-    if (link?.href && /^(https?:\/\/|mailto:)/i.test(link.href)) text = <a href={link.href} rel="noopener noreferrer">{text}</a>;
+    if (link?.href && /^(https?:\/\/|mailto:|\/)/i.test(link.href)) text = <a href={link.href} rel="noopener noreferrer">{text}</a>;
    }
   }
   return <Fragment key={child._key}>{text}</Fragment>;

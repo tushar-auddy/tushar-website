@@ -12,8 +12,14 @@ import { type Article, articles, formatDate, getLocalArticles } from '@/lib/arti
 import { RelatedArticles } from './related-articles';
 import { ArticleContents, ArticleFaq } from './article-extras';
 
+function inlineLinks(text: string) {
+ return text.split(/(\[[^\]]+\]\((?:https?:\/\/[^)\s]+|\/[^)\s]+)\))/g).map((part, i) => {
+  const match = part.match(/^\[([^\]]+)\]\((https?:\/\/[^)\s]+|\/[^)\s]+)\)$/);
+  return match ? <a key={i} href={match[2]}>{match[1]}</a> : <span key={i}>{part}</span>;
+ });
+}
 export function ArticleBody({body}: {body: string}) {
- return <div className="reading-body">{body.split(/\n\s*\n/).filter(Boolean).map((block,i)=>block.startsWith('### ')?<h3 id={`section-${i}`} key={i}>{block.slice(4)}</h3>:block.startsWith('## ')?<h2 id={`section-${i}`} key={i}>{block.slice(3)}</h2>:block.startsWith('# ')?<h2 id={`section-${i}`} key={i}>{block.slice(2)}</h2>:<p key={i}>{block.split('\n').map((line,n)=><span key={n}>{n>0&&<br/>}{line}</span>)}</p>)}</div>;
+ return <div className="reading-body">{body.split(/\n\s*\n/).filter(Boolean).map((block,i)=>block.startsWith('### ')?<h3 id={`section-${i}`} key={i}>{block.slice(4)}</h3>:block.startsWith('## ')?<h2 id={`section-${i}`} key={i}>{block.slice(3)}</h2>:block.startsWith('# ')?<h2 id={`section-${i}`} key={i}>{block.slice(2)}</h2>:<p key={i}>{block.split('\n').map((line,n)=><span key={n}>{n>0&&<br/>}{inlineLinks(line)}</span>)}</p>)}</div>;
 }
 export function Reader({article, localOnly = false}: {article: OnlineArticle; localOnly?: boolean}) {
  const shareTimer=useRef<ReturnType<typeof setTimeout>|null>(null);
@@ -26,7 +32,7 @@ export function Reader({article, localOnly = false}: {article: OnlineArticle; lo
 export function LocalReader(){
  const slug=useSearchParams().get('story');
  const [article,setArticle]=useState<OnlineArticle|null>(null);const [ready,setReady]=useState(false);const [error,setError]=useState(false);
- useEffect(()=>{const controller=new AbortController();setReady(false);setError(false);if(!slug){setArticle(null);setReady(true);return()=>controller.abort();}fetchPublishedArticles(controller.signal).then(items=>{setArticle(items.find(a=>a.slug===slug)||articles.find(a=>a.slug===slug)||getLocalArticles().find(a=>a.slug===slug&&a.status==='published')||null);setReady(true);}).catch(e=>{if(e.name==='AbortError')return;const local=articles.find(a=>a.slug===slug)||getLocalArticles().find(a=>a.slug===slug&&a.status==='published');setArticle(local||null);setError(!local);setReady(true);});return()=>controller.abort();},[slug]);
+ useEffect(()=>{const controller=new AbortController();setReady(false);setError(false);if(!slug){setArticle(null);setReady(true);return()=>controller.abort();}fetchPublishedArticles(controller.signal).then(items=>{setArticle(articles.find(a=>a.slug===slug)||items.find(a=>a.slug===slug)||getLocalArticles().find(a=>a.slug===slug&&a.status==='published')||null);setReady(true);}).catch(e=>{if(e.name==='AbortError')return;const local=articles.find(a=>a.slug===slug)||getLocalArticles().find(a=>a.slug===slug&&a.status==='published');setArticle(local||null);setError(!local);setReady(true);});return()=>controller.abort();},[slug]);
  if(!ready)return <div className="not-found" role="status"><p>Opening your story…</p></div>;
  if(!article)return <div className="not-found"><meta name="robots" content="noindex,follow"/><h1>{error?'Unable to load this story.':'This story is still being written.'}</h1><p>{error?'Please check your connection and try again.':'It may be a draft, or the link may have changed.'}</p>{error&&<button className="primary-button" onClick={()=>window.location.reload()}>Try again</button>}<Link className="text-link" href="/journal/">Explore the journal <ArrowUpRight size={17}/></Link></div>;
  return <Reader article={article} localOnly={!article.online}/>;

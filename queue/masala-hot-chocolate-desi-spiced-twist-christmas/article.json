@@ -4,5 +4,32 @@
   "category": "Lifestyle",
   "excerpt": "Cinnamon, cardamom, ginger and a pinch of black pepper turn plain hot chocolate into a blanket in a mug. The desi masala twist is the cozy drink of Christmas week.",
   "coverAlt": "A steaming mug of masala hot chocolate surrounded by bowls of cinnamon sticks, cardamom pods, black peppercorns, star anise and cocoa on a flat colourful background.",
-  "publishAt": "2026-12-19T13:00:00+05:30"
+  "publishAt": "2026-12-19T13:00:00+05:30",
+  "seoTitle": "Masala Hot Chocolate: The Desi Spiced Twist",
+  "seoDescription": "Cinnamon, cardamom, ginger and black pepper turn hot chocolate desi. Try this spiced masala hot chocolate recipe for two this Christmas week.",
+  "keywords": {
+    "focus": "masala hot chocolate",
+    "related": [
+      "spiced hot chocolate",
+      "desi hot chocolate",
+      "Christmas drinks",
+      "cinnamon cardamom",
+      "winter recipe"
+    ]
+  },
+  "schemaType": "BlogPosting",
+  "faq": [
+    {
+      "question": "What spices go in masala hot chocolate?",
+      "answer": "Cinnamon, green cardamom, fresh ginger and a pinch of black pepper, warmed gently in milk with dark chocolate and cocoa."
+    },
+    {
+      "question": "How many people does this masala hot chocolate recipe serve?",
+      "answer": "The recipe in this article makes masala hot chocolate for two, using 500 ml milk and 100 g dark chocolate."
+    },
+    {
+      "question": "Should the milk boil for masala hot chocolate?",
+      "answer": "No. Heat the milk with the spices on a low flame until steaming and fragrant, about five minutes, without letting it boil hard."
+    }
+  ]
 }

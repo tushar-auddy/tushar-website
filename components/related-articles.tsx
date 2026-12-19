@@ -8,10 +8,10 @@ import { fetchPublishedArticles, type OnlineArticle } from '@/lib/content';
 import { ArticleCard } from './journal';
 
 export function RelatedArticles({ article }: { article: OnlineArticle }) {
- const [candidates, setCandidates] = useState<OnlineArticle[]>(article.online ? [] : articles);
+ const [candidates, setCandidates] = useState<OnlineArticle[]>(articles);
  useEffect(() => {
   const controller = new AbortController();
-  fetchPublishedArticles(controller.signal).then(remote => setCandidates(remote.length ? remote : article.online ? [] : articles)).catch(() => {});
+  fetchPublishedArticles(controller.signal).then(remote => { const merged = new Map(remote.map(a => [a.slug, a])); for (const a of articles) merged.set(a.slug, a); setCandidates([...merged.values()]); }).catch(() => {});
   return () => controller.abort();
  }, [article.online]);
  const related = relatedArticles(article, candidates);

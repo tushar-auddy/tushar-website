@@ -47,3 +47,5 @@ The whole thing takes about 10 minutes, which is exactly the point. Cozy should 
 December in India is a strange, lovely season. Half the country is pulling out sweaters it will wear for three weeks, Christmas cakes are appearing in every bakery, and evenings suddenly feel made for staying in. A mug of masala hot chocolate fits that mood perfectly: familiar enough to feel like home, new enough to feel like a treat.
 
 So this week, before the year ends, skip the plain packet mix. Melt real chocolate, crush three cardamom pods, and let your kitchen smell like winter. Some recipes feed you. This one hugs you back.
+
+More from the journal: browse the [Lifestyle stories](https://tushar-auddy.github.io/tushar-website/journal/?category=Lifestyle) for more winter reading.
