@@ -24,5 +24,4 @@ Nevertheless, if the extra time means the Sendai Colony fallout, Hakari's chaos,
 
 October 2027. Start the countdown.
 
-For the full story of how fans got here, read yesterday's post: [Jujutsu Kaisen Season 4 Has No Release Date, and Fans Are Running Out of Patience](/journal/jujutsu-kaisen-season-4-release-date-jump-festa/).
-
+For the full story of how fans got here, read yesterday's post: [Jujutsu Kaisen Season 4 Has No Release Date, and Fans Are Running Out of Patience](https://tushar-auddy.github.io/tushar-website/journal/jujutsu-kaisen-season-4-release-date-jump-festa/). Jump Festa had one more comeback in store, too: [Naruto: Shadow Rising will run weekly in 2027](https://tushar-auddy.github.io/tushar-website/journal/naruto-shadow-rising-weekly-serialization-2027-kishimoto/).

@@ -48,4 +48,4 @@ December in India is a strange, lovely season. Half the country is pulling out s
 
 So this week, before the year ends, skip the plain packet mix. Melt real chocolate, crush three cardamom pods, and let your kitchen smell like winter. Some recipes feed you. This one hugs you back.
 
-More from the journal: browse the [Lifestyle stories](https://tushar-auddy.github.io/tushar-website/journal/?category=Lifestyle) for more winter reading.
+More winter reading from the journal: [why 18 December 2022 means even more for Messi now](https://tushar-auddy.github.io/tushar-website/journal/messi-four-years-completing-football-18-december-2022/), the [Avengers: Doomsday split between global and Indian critics](https://tushar-auddy.github.io/tushar-website/journal/avengers-doomsday-indian-critics-robert-downey-jr-second-chance/), and the [Lifestyle stories](https://tushar-auddy.github.io/tushar-website/journal/?category=Lifestyle).

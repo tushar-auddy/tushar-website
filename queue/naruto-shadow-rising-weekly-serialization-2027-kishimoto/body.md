@@ -33,3 +33,5 @@ Neither has an exact chapter count, an English simulpub plan, or an India releas
 What is confirmed is enough to change the conversation. *Shadow Rising* has passed the magazine's serialisation meeting, it will run weekly, and Kishimoto himself is writing and drawing Naruto's road to the Hokage seat.
 
 After 12 years, the boy who once painted the Hokage faces is finally getting the story of how he earned his own.
+
+Shadow Rising was not Jump Festa's only big promise. [Jujutsu Kaisen Season 4 finally has an October 2027 release window](https://tushar-auddy.github.io/tushar-website/journal/jujutsu-kaisen-season-4-october-2027-release-jump-festa/), ending the wait that [yesterday's Jump Festa preview](https://tushar-auddy.github.io/tushar-website/journal/jujutsu-kaisen-season-4-release-date-jump-festa/) said fans were running out of patience with.

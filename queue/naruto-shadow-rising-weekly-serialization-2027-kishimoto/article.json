@@ -5,14 +5,32 @@
   "excerpt": "Masashi Kishimoto returns to draw Naruto after 12 years. Shadow Rising will run weekly in Weekly Shonen Jump in 2027 for about six months, with Team 7 reuniting before Naruto becomes Hokage.",
   "coverAlt": "An open manga manuscript with a pen and the Hokage stone faces on a flat abstract background.",
   "publishAt": "2026-12-20T09:00:00+05:30",
-  "seoTitle": "Naruto: Shadow Rising Weekly Serialization Confirmed for 2027",
-  "seoDescription": "Masashi Kishimoto returns to draw Naruto after 12 years. Shadow Rising will run weekly in Weekly Shonen Jump in 2027 for about six months, with Team 7 reuniting before Naruto becomes Hokage.",
-  "keywords": [
-    "Naruto Shadow Rising",
-    "Masashi Kishimoto",
-    "Weekly Shonen Jump",
-    "Jump Festa",
-    "Team 7",
-    "Naruto new manga 2027"
+  "seoTitle": "Naruto: Shadow Rising Runs Weekly in 2027",
+  "seoDescription": "Naruto: Shadow Rising brings Masashi Kishimoto back after 12 years, running weekly in Weekly Shonen Jump in 2027 for about six months with Team 7 reunited.",
+  "keywords": {
+    "focus": "Naruto Shadow Rising",
+    "related": [
+      "Masashi Kishimoto",
+      "Weekly Shonen Jump",
+      "Jump Festa",
+      "Team 7",
+      "Naruto new manga 2027",
+      "anime"
+    ]
+  },
+  "schemaType": "NewsArticle",
+  "faq": [
+    {
+      "question": "When does Naruto: Shadow Rising start?",
+      "answer": "Naruto: Shadow Rising will be serialised weekly in Weekly Shonen Jump in 2027. The exact start date has not been announced yet."
+    },
+    {
+      "question": "How long will Naruto: Shadow Rising run?",
+      "answer": "Masashi Kishimoto expects the weekly run to last about six months, though that estimate depends on popularity."
+    },
+    {
+      "question": "Is Masashi Kishimoto drawing Naruto: Shadow Rising himself?",
+      "answer": "Yes. Kishimoto is writing and drawing Naruto again after about 12 years, with Team 7 reuniting before Naruto becomes Hokage."
+    }
   ]
 }
