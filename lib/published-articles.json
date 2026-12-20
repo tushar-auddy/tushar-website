@@ -1166,23 +1166,44 @@
     ],
     "status": "published",
     "seo": {
-      "title": "Naruto: Shadow Rising Weekly Serialization Confirmed for 2027",
-      "description": "Masashi Kishimoto returns to draw Naruto after 12 years. Shadow Rising will run weekly in Weekly Shonen Jump in 2027 for about six months, with Team 7 reuniting before Naruto becomes Hokage.",
-      "socialTitle": "Naruto: Shadow Rising Weekly Serialization Confirmed for 2027",
-      "socialDescription": "Masashi Kishimoto returns to draw Naruto after 12 years. Shadow Rising will run weekly in Weekly Shonen Jump in 2027 for about six months, with Team 7 reuniting before Naruto becomes Hokage."
+      "title": "Naruto: Shadow Rising Runs Weekly in 2027",
+      "description": "Naruto: Shadow Rising brings Masashi Kishimoto back after 12 years, running weekly in Weekly Shonen Jump in 2027 for about six months with Team 7 reunited.",
+      "socialTitle": "Naruto: Shadow Rising Runs Weekly in 2027",
+      "socialDescription": "Naruto: Shadow Rising brings Masashi Kishimoto back after 12 years, running weekly in Weekly Shonen Jump in 2027 for about six months with Team 7 reunited."
     },
-    "keywords": [
-      "Naruto Shadow Rising",
-      "Masashi Kishimoto",
-      "Weekly Shonen Jump",
-      "Jump Festa",
-      "Team 7",
-      "Naruto new manga 2027"
-    ],
+    "keywords": {
+      "focus": "Naruto Shadow Rising",
+      "related": [
+        "Masashi Kishimoto",
+        "Weekly Shonen Jump",
+        "Jump Festa",
+        "Team 7",
+        "Naruto new manga 2027",
+        "anime"
+      ]
+    },
     "schema": {
-      "type": "BlogPosting",
-      "includeFaq": false
-    }
+      "type": "NewsArticle",
+      "includeFaq": true
+    },
+    "faq": [
+      {
+        "_key": "faq-1",
+        "question": "When does Naruto: Shadow Rising start?",
+        "answer": "Naruto: Shadow Rising will be serialised weekly in Weekly Shonen Jump in 2027. The exact start date has not been announced yet."
+      },
+      {
+        "_key": "faq-2",
+        "question": "How long will Naruto: Shadow Rising run?",
+        "answer": "Masashi Kishimoto expects the weekly run to last about six months, though that estimate depends on popularity."
+      },
+      {
+        "_key": "faq-3",
+        "question": "Is Masashi Kishimoto drawing Naruto: Shadow Rising himself?",
+        "answer": "Yes. Kishimoto is writing and drawing Naruto again after about 12 years, with Team 7 reuniting before Naruto becomes Hokage."
+      }
+    ],
+    "modifiedAt": "2026-12-20T11:29:20.704Z"
   },
   {
     "slug": "jujutsu-kaisen-season-4-october-2027-release-jump-festa",
@@ -1393,24 +1414,46 @@
       }
     ],
     "status": "published",
-    "keywords": [
-      "Jujutsu Kaisen Season 4",
-      "Jujutsu Kaisen October 2027",
-      "Culling Game Part 2",
-      "Jump Festa",
-      "MAPPA"
-    ],
+    "keywords": {
+      "focus": "Jujutsu Kaisen Season 4 October 2027",
+      "related": [
+        "Jujutsu Kaisen Season 4",
+        "The Culling Game Part 2",
+        "Jump Festa",
+        "MAPPA",
+        "Hana Kurusu",
+        "Angel",
+        "anime"
+      ]
+    },
     "schema": {
-      "type": "BlogPosting",
-      "includeFaq": false
+      "type": "NewsArticle",
+      "includeFaq": true
     },
     "seo": {
       "title": "Jujutsu Kaisen Season 4 Release: October 2027 Confirmed",
-      "description": "Jujutsu Kaisen Season 4, The Culling Game Part 2, premieres October 2027 in Japan, MAPPA confirmed at Jump Festa. Exact day and India streaming are still to come.",
+      "description": "Jujutsu Kaisen Season 4 premieres in October 2027 in Japan, MAPPA confirmed at Jump Festa. Exact day, episode count and India streaming are still to come.",
       "socialTitle": "Jujutsu Kaisen Season 4 Release: October 2027 Confirmed",
-      "socialDescription": "Jujutsu Kaisen Season 4, The Culling Game Part 2, premieres October 2027 in Japan, MAPPA confirmed at Jump Festa. Exact day and India streaming are still to come."
+      "socialDescription": "Jujutsu Kaisen Season 4 premieres in October 2027 in Japan, MAPPA confirmed at Jump Festa. Exact day, episode count and India streaming are still to come."
     },
-    "modifiedAt": "2026-12-19T15:10:56.643Z"
+    "modifiedAt": "2026-12-20T11:29:20.702Z",
+    "faq": [
+      {
+        "_key": "faq-1",
+        "question": "When does Jujutsu Kaisen Season 4 premiere?",
+        "answer": "Jujutsu Kaisen Season 4, The Culling Game Part 2, premieres in October 2027 in Japan, as confirmed at Jump Festa."
+      },
+      {
+        "_key": "faq-2",
+        "question": "Is there an exact Jujutsu Kaisen Season 4 release date or India streaming date?",
+        "answer": "Not yet. The exact premiere day, episode count, and India or international streaming date were not announced at Jump Festa."
+      },
+      {
+        "_key": "faq-3",
+        "question": "Who voices Hana Kurusu and Angel in Jujutsu Kaisen Season 4?",
+        "answer": "Ami Koshimizu joins as Hana Kurusu, and Miyuki Sawashiro voices Tenshi, also known as Angel."
+      }
+    ]
   },
   {
     "slug": "masala-hot-chocolate-desi-spiced-twist-christmas",
