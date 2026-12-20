@@ -1,0 +1,125 @@
+Patrice Evra won five Premier League titles with Manchester United.
+
+He won the Champions League in Moscow in 2008.
+
+He bled for the badge for eight years.
+
+So when Evra says he wants United relegated, it is not a rival mocking the club.
+
+It is a legend looking at the wreckage and choosing the fire.
+
+## Where Evra Said It
+
+Evra made the shocking admission on Piers Morgan's *Sports Uncensored* show this week.
+
+He was appearing alongside former Crystal Palace chairman Simon Jordan.
+
+You can [watch Evra say it on Sports Uncensored](https://www.facebook.com/reel/1163019549847886/).
+
+"I love Pochettino as a coach, I'm happy for him to be at the club," Evra began.
+
+"But if you ask my opinion of what I want right now, and it hurts what I'm going to say, I want United to get relegated."
+
+"Because at least we can start from zero, maybe the owner will sell."
+
+Simon Jordan pushed back immediately.
+
+He argued that even relegation might not force the Glazer family, reportedly asking as much as £8 billion for their majority stake, to sell.
+
+Evra did not back down.
+
+"Maybe they won't, I don't know Simon," he replied.
+
+"But I think for the fans, at least get relegated, win the Championship, celebrate the title, peel everything back and start from zero."
+
+In French, he added, they call this *déjà vu*.
+
+Every season, the same misery. The same false dawn. The same collapse.
+
+## A Season That Has Become a Nightmare
+
+To understand Evra's pain, look at the table.
+
+After 15 Premier League games, Manchester United sit 19th.
+
+They have 11 points. Two wins. Five draws. Eight defeats.
+
+They are level on points with bottom-placed Crystal Palace.
+
+They stay off the bottom only on goal difference.
+
+Last Sunday, Palace beat them 2-1 at Selhurst Park.
+
+The team that was supposed to be rescued is now losing to the only team below them.
+
+The numbers are brutal.
+
+United have conceded 32 goals in 15 league games.
+
+They have not kept a single clean sheet in the league all season.
+
+Across all competitions, they have conceded in 18 straight matches.
+
+That is their longest such run since 1964.
+
+Mauricio Pochettino arrived in November as the rescue manager.
+
+He replaced Michael Carrick, who was sacked with the club already in the relegation zone.
+
+Pochettino has lost four of his first five league games.
+
+Liverpool beat United 4-0 at Anfield.
+
+Brentford won 4-0 at Old Trafford.
+
+Newcastle and Crystal Palace followed.
+
+The only win came against Coventry City, 3-1 on December 5.
+
+Even that day, protesting fans blocked the team bus and delayed the match by 95 minutes.
+
+That is where Manchester United are now.
+
+The protests are part of the fixture list.
+
+## The Cruel Twist: Evra Does Not Think It Will Happen
+
+Here is the twist that makes Evra's words hurt even more.
+
+He does not actually believe United will go down.
+
+"No chance," he said, because of Pochettino.
+
+"I love him as a coach. I'm happy he's at the club."
+
+So Evra wants the reset, but backs the manager to prevent it.
+
+He wants the owners gone, but doubts relegation would force them out.
+
+He wants the fans to celebrate a Championship title, because celebrating anything at Old Trafford now feels impossible.
+
+That is not hatred. That is grief.
+
+This is a man who played under Sir Alex Ferguson.
+
+He knows what this club sounded like when it believed in itself.
+
+He has watched 13 years of drift since Ferguson left in 2013.
+
+Managers have come and gone. Money has been spent and wasted.
+
+And somehow, every season, United end up back at the same place, only lower.
+
+On Sunday night, United travelled to league leaders Arsenal at the Emirates.
+
+Another defeat, and results elsewhere could leave them bottom of the Premier League at Christmas.
+
+The most decorated club in English football.
+
+Bottom. At Christmas.
+
+Evra's wish sounds shocking only until you say the table out loud.
+
+Then it sounds like something else.
+
+It sounds like a legend who has run out of gentler ways to say: burn it down, and let us start again.
