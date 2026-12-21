@@ -123,3 +123,5 @@ Evra's wish sounds shocking only until you say the table out loud.
 Then it sounds like something else.
 
 It sounds like a legend who has run out of gentler ways to say: burn it down, and let us start again.
+
+More football from the journal: [the 97 seconds that nearly broke Messi's heart](https://tushar-auddy.github.io/tushar-website/journal/messi-97-seconds-mbappe-nearly-stole-world-cup-coronation/), [why 18 December 2022 means even more for Messi now](https://tushar-auddy.github.io/tushar-website/journal/messi-four-years-completing-football-18-december-2022/), and the [Sports stories](https://tushar-auddy.github.io/tushar-website/journal/?category=Sports).

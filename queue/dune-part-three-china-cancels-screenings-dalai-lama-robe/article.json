@@ -1,17 +1,36 @@
 {
-  "title": "One Sentence About a Robe: China Cancels Dune: Part Three Screenings After Costume Designer Mentions the Dalai Lama",
-  "slug": "dune-part-three-china-cancels-screenings-dalai-lama-robe",
   "category": "Entertainment",
-  "excerpt": "China cancelled the Beijing premiere and advance screenings of Dune: Part Three after costume designer Jacqueline West said Paul Atreides' robe was inspired by the Dalai Lama. One sentence stopped an emperor.",
   "coverAlt": "Two robes hanging side by side in a desert, one maroon and saffron and one dark imperial, with a sandworm behind them and a torn ticket in the sand.",
+  "excerpt": "China cancelled the Beijing premiere and advance screenings of Dune: Part Three after costume designer Jacqueline West said Paul Atreides' robe was inspired by the Dalai Lama. One sentence stopped an emperor.",
+  "faq": [
+    {
+      "answer": "China cancelled the Beijing premiere and advance screenings after costume designer Jacqueline West said Paul Atreides' robe was inspired by a robe she had seen the Dalai Lama wear. No official body publicly confirmed the reason.",
+      "question": "Why were Dune: Part Three screenings cancelled in China?"
+    },
+    {
+      "answer": "No. Nothing in the film mentions Tibet and no scene shows the Dalai Lama; the controversy is over the costume designer's remarks about her inspiration.",
+      "question": "Is the Dalai Lama in Dune: Part Three?"
+    },
+    {
+      "answer": "That is unclear. The December 21 and 22 premiere events and preview screenings were called off, and it is not yet known whether regulators intend to block the December 31 theatrical release altogether.",
+      "question": "Will Dune: Part Three still release in China on December 31?"
+    }
+  ],
+  "keywords": {
+    "focus": "Dune Part Three China cancelled",
+    "related": [
+      "Dune Part Three",
+      "China cancels Dune screenings",
+      "Dalai Lama robe",
+      "Jacqueline West",
+      "Timothee Chalamet Paul Atreides",
+      "Denis Villeneuve"
+    ]
+  },
   "publishAt": "2026-12-20T13:00:00+05:30",
-  "seoTitle": "Dune: Part Three China Screenings Cancelled Over Dalai Lama Robe",
-  "seoDescription": "China cancelled Dune: Part Three premiere and advance screenings after Jacqueline West said Paul's robe was inspired by the Dalai Lama. The December 31 release is now in doubt.",
-  "keywords": [
-    "Dune Part Three",
-    "China cancels Dune screenings",
-    "Dalai Lama robe",
-    "Jacqueline West",
-    "Timothee Chalamet Paul Atreides"
-  ]
+  "schemaType": "NewsArticle",
+  "seoDescription": "China cancelled Dune: Part Three's Beijing premiere and advance screenings after Jacqueline West linked Paul's robe to the Dalai Lama. Release in doubt.",
+  "seoTitle": "Dune: Part Three China Screenings Cancelled",
+  "slug": "dune-part-three-china-cancels-screenings-dalai-lama-robe",
+  "title": "One Sentence About a Robe: China Cancels Dune: Part Three Screenings After Costume Designer Mentions the Dalai Lama"
 }
