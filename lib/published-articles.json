@@ -663,12 +663,16 @@
       "Tevez four goals"
     ],
     "schema": {
-      "type": "BlogPosting"
+      "type": "BlogPosting",
+      "includeFaq": false
     },
     "seo": {
-      "title": "Four Goals, Two Teams, One Last Party: Carlos Tevez Scored f",
-      "description": "Carlos Tevez scored four goals, two for each side, as Messi, Evra, Buffon, Giggs and Aguero turned his farewell match at La Bombonera into a 7-5 party."
-    }
+      "title": "Carlos Tevez Farewell Match: Four Goals in 7-5 Fiesta",
+      "description": "Carlos Tevez scored for both sides in his farewell match as Messi, Evra, Buffon, Giggs and Aguero turned La Bombonera into a 7-5 celebration.",
+      "socialTitle": "Carlos Tevez Farewell Match: Four Goals in 7-5 Fiesta",
+      "socialDescription": "Carlos Tevez scored for both sides in his farewell match as Messi, Evra, Buffon, Giggs and Aguero turned La Bombonera into a 7-5 celebration."
+    },
+    "modifiedAt": "2026-12-21T19:27:00.022Z"
   },
   {
     "slug": "patrice-evra-wants-manchester-united-relegated-sports-uncensored",
