@@ -40,25 +40,25 @@ Every season, the same misery. The same false dawn. The same collapse.
 
 To understand Evra's pain, look at the table.
 
-After 15 Premier League games, Manchester United sit 19th.
+After 16 Premier League games, Manchester United sit 20th.
 
-They have 11 points. Two wins. Five draws. Eight defeats.
+Bottom of the table. Eleven points. Two wins. Five draws. Nine defeats.
 
-They are level on points with bottom-placed Crystal Palace.
+They are a point behind Crystal Palace and Ipswich Town above them, and two points from safety.
 
-They stay off the bottom only on goal difference.
+On Sunday, Palace drew 2-2 at Sunderland, and that point alone was enough to drop United to last place before they had even kicked off.
 
-Last Sunday, Palace beat them 2-1 at Selhurst Park.
+A week earlier, Palace had beaten them 2-1 at Selhurst Park.
 
-The team that was supposed to be rescued is now losing to the only team below them.
+The team that was supposed to be rescued is now below the team that was propping up the table.
 
 The numbers are brutal.
 
-United have conceded 32 goals in 15 league games.
+United have conceded 35 goals in 16 league games.
 
 They have not kept a single clean sheet in the league all season.
 
-Across all competitions, they have conceded in 18 straight matches.
+Across all competitions, they have conceded in 19 straight matches.
 
 That is their longest such run since 1964.
 
@@ -66,13 +66,13 @@ Mauricio Pochettino arrived in November as the rescue manager.
 
 He replaced Michael Carrick, who was sacked with the club already in the relegation zone.
 
-Pochettino has lost four of his first five league games.
+Pochettino has now lost five of his first six league games.
 
 Liverpool beat United 4-0 at Anfield.
 
 Brentford won 4-0 at Old Trafford.
 
-Newcastle and Crystal Palace followed.
+Newcastle and Crystal Palace followed, and then Arsenal on Sunday night.
 
 The only win came against Coventry City, 3-1 on December 5.
 
@@ -110,9 +110,11 @@ Managers have come and gone. Money has been spent and wasted.
 
 And somehow, every season, United end up back at the same place, only lower.
 
-On Sunday night, United travelled to league leaders Arsenal at the Emirates.
+On Sunday night, United travelled to league leaders Arsenal at the Emirates, already bottom after Palace's draw.
 
-Another defeat, and results elsewhere could leave them bottom of the Premier League at Christmas.
+They fought, too. Christos Tzolis and Piero Hincapié put Arsenal 2-0 up, Bruno Fernandes pulled one back from the penalty spot, and after Kai Havertz made it 3-1, Fernandes scored again to set up a frantic finish.
+
+But brave defeats do not move you off the bottom. Arsenal won 3-2, and United will spend Christmas in last place for the first time since 1936.
 
 The most decorated club in English football.
 
