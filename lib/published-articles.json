@@ -930,12 +930,16 @@
       "Stan Lee absence"
     ],
     "schema": {
-      "type": "BlogPosting"
+      "type": "BlogPosting",
+      "includeFaq": false
     },
     "seo": {
-      "title": "Avengers: Doomsday Is Not Like Any Avengers Film Before It —",
-      "description": "Avengers: Doomsday hurts differently: Stan Lee's absence, Ant-Man's cake recipe, Doom's Battleworld and Captain America's choice to live for himself."
-    }
+      "title": "Avengers: Doomsday Is Not Like Any Avengers Film Before It",
+      "description": "Why Avengers: Doomsday hurts differently: emotional weight, Stan Lee's absence, Ant-Man's death, Doom's Battleworld and Captain America's choice.",
+      "socialTitle": "Avengers: Doomsday Is Not Like Any Avengers Film Before It",
+      "socialDescription": "Why Avengers: Doomsday hurts differently: emotional weight, Stan Lee's absence, Ant-Man's death, Doom's Battleworld and Captain America's choice."
+    },
+    "modifiedAt": "2026-12-27T18:02:08.610Z"
   },
   {
     "slug": "carlos-tevez-farewell-match-messi-evra-7-5-fiesta",
