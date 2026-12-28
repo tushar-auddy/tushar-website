@@ -86,14 +86,4 @@ And for one night, La Bombonera was not a stadium. It was a family reunion where
 
 Adios, Apache. Football had fun saying goodbye to you.
 
----
-
-**SEO notes**
-- Category: Sports
-- Slug: `carlos-tevez-farewell-match-messi-hat-trick-adios-apache`
-- Meta title: Carlos Tevez Farewell: Four Goals, Messi Hat-Trick (50 chars)
-- Meta description: Carlos Tevez scored four goals for both sides as Messi hit a hat-trick in a 7-5 farewell fiesta at La Bombonera, with Evra, Giggs and Buffon joining the party. (158 chars)
-- Focus keyword: Carlos Tevez farewell match
-- Related: Adios Apache, Messi hat-trick, La Bombonera, Patrice Evra, Boca Juniors legends
-- Schema: NewsArticle + FAQ
-- Interlinks: Evra Manchester United article, both Messi articles, Sports category
+More football from the journal: [why Evra wants Manchester United relegated](https://tushar-auddy.github.io/tushar-website/journal/patrice-evra-wants-manchester-united-relegated-sports-uncensored/), [why 18 December 2022 means even more for Messi now](https://tushar-auddy.github.io/tushar-website/journal/messi-four-years-completing-football-18-december-2022/), and the [Sports stories](https://tushar-auddy.github.io/tushar-website/journal/?category=Sports).

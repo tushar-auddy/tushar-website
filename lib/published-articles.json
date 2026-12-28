@@ -28,12 +28,33 @@
         "_key": "paragraph-2",
         "_type": "block",
         "style": "normal",
-        "markDefs": [],
+        "markDefs": [
+          {
+            "_key": "link-doomsday-prev",
+            "_type": "link",
+            "href": "https://tushar-auddy.github.io/tushar-website/journal/avengers-doomsday-indian-critics-robert-downey-jr-second-chance/"
+          }
+        ],
         "children": [
           {
-            "_key": "text-2",
+            "_key": "text-doomsday-1",
             "_type": "span",
-            "text": "When I wrote about [*Avengers: Doomsday*](https://tushar-auddy.github.io/tushar-website/journal/avengers-doomsday-indian-critics-robert-downey-jr-second-chance/) earlier, the conversation was about criticism.",
+            "text": "When I wrote about ",
+            "marks": []
+          },
+          {
+            "_key": "text-doomsday-2",
+            "_type": "span",
+            "text": "Avengers: Doomsday",
+            "marks": [
+              "em",
+              "link-doomsday-prev"
+            ]
+          },
+          {
+            "_key": "text-doomsday-3",
+            "_type": "span",
+            "text": " earlier, the conversation was about criticism.",
             "marks": []
           }
         ]
@@ -939,7 +960,7 @@
       "socialTitle": "Avengers: Doomsday Is Not Like Any Avengers Film Before It",
       "socialDescription": "Why Avengers: Doomsday hurts differently: emotional weight, Stan Lee's absence, Ant-Man's death, Doom's Battleworld and Captain America's choice."
     },
-    "modifiedAt": "2026-12-27T18:02:08.610Z"
+    "modifiedAt": "2026-12-28T05:45:00.000Z"
   },
   {
     "slug": "carlos-tevez-farewell-match-messi-evra-7-5-fiesta",
@@ -950,7 +971,7 @@
     "imageAlt": "Carlos Tevez walking out smiling through a guard of honour from Messi, Evra, Buffon, Giggs and Aguero, with blue and gold balloons and confetti.",
     "date": "2026-12-21T16:13:00.000Z",
     "readTime": "5 min read",
-    "body": "Carlos Tevez did not pick a side at his own farewell. He scored twice for Boca Juniors' legends, twice for his friends, and somehow both teams still lost to him.\n\nThat was the magic of \"Adios Apache\" at La Bombonera on Sunday.\n\nFive years after his final competitive match, Tevez finally got his goodbye. His Friends beat the Boca legends 7-5 in a 12-goal party that felt less like a football match and more like a family reunion.\n\n## A Pitch Full of Football Royalty\n\nLook at the names who turned up for Carlitos.\n\nLionel Messi, Sergio Aguero, Ryan Giggs, Patrice Evra, Wayne Rooney, Gianluigi Buffon, Giorgio Chiellini, Leonardo Bonucci, Rio Ferdinand and Edwin van der Sar lined up for Tevez's Friends.\n\nAcross from them stood Martin Palermo, Juan Roman Riquelme and Gabriel Batistuta in Boca colours.\n\nRoberto Mancini coached one bench. Carlos Bianchi coached the other.\n\nEvery introduction drew a chant. Palermo could not hold back his tears when the Bombonera sang his name.\n\nThis was not a testimonial where legends wave and walk. Everyone came to play, and everyone came to have fun.\n\n## Evra to Giggs, Like Old Times\n\nThe Manchester United reunion produced one of the night's sweetest moments.\n\nEvra found Giggs on the edge of the box. Giggs answered with a cheeky chip that made it look easy.\n\nFor United fans, it was a small time machine. Two old teammates, one familiar combination, zero rust.\n\nEvra had spent the week warning that United could be relegated. On Sunday night, he was simply a friend again, smiling in Buenos Aires.\n\n## Messi Refused to Be a Guest\n\nMessi was supposed to be there to honour Tevez. Instead, he nearly stole the show, as Messi tends to do.\n\nHe opened the scoring from inside the box. He headed in Aguero's cross for his second.\n\nThen Tevez himself set him free, and Messi lifted a delicate chip over the goalkeeper to complete his hat-trick.\n\nThree goals and two assists. Five direct goal contributions in a farewell match.\n\nReports said Messi almost looked embarrassed by his first goal. By the second, he allowed himself a little celebration.\n\nEven at a party, the greatest cannot switch off.\n\n## Palermo, Buffon and the Penalty That Would Not End\n\nThen came the comedy.\n\nPalermo stepped up for a penalty against Buffon. Buffon saved it.\n\nThe referee ordered a retake for leaving his line. Buffon saved that one too.\n\nAgain the referee intervened. At the third attempt, Palermo finally scored.\n\nThe stadium laughed, because everyone understood the joke. In 1999, Palermo famously missed three penalties in one Copa America match against Colombia.\n\nThis time, football gave him a happier ending. Buffon played the villain twice, then let the hero have his moment.\n\nThat was the spirit of the whole night. Competitive enough to be brilliant, generous enough to be kind.\n\n## The Shirt Under the Shirt\n\nBeneath all the laughter sat something deeper.\n\nAfter 10 minutes, Tevez took off his black Boca-inspired shirt and revealed a Diego Maradona jersey underneath.\n\nLater, a tribute video to Maradona played on the big screens. Tevez and many supporters were left in tears, chanting the late legend's name.\n\nThe boy from Fuerte Apache never forgot who came before him. \"El Apache\" carried his neighbourhood, his people and his idol with him to the very end.\n\nA light show traced his journey from that working-class neighbourhood to Boca, Corinthians, West Ham, Manchester United, Manchester City and Juventus.\n\nTwenty-nine titles later, the centre of the pitch read simply: \"Gracias Apache.\"\n\n## \"Not Even in My Wildest Dreams\"\n\nTevez could barely believe the night himself.\n\n\"I never thought this day would come, not even in my wildest dreams,\" he said. \"This is really special; it means so much for me to experience a night like this. I will hold it all in my heart forever.\"\n\nThat is why this farewell worked. It was not built on speeches. It was built on goals, jokes, old friends and a crowd that refused to let him leave quietly.\n\nNobody really defended. Everybody laughed.\n\nAnd for one night, La Bombonera was not a stadium. It was a family reunion where the guest of honour refused to pick a side.\n\nAdios, Apache. Football had fun saying goodbye to you.\n\n---\n\n**SEO notes**\n- Category: Sports\n- Slug: `carlos-tevez-farewell-match-messi-hat-trick-adios-apache`\n- Meta title: Carlos Tevez Farewell: Four Goals, Messi Hat-Trick (50 chars)\n- Meta description: Carlos Tevez scored four goals for both sides as Messi hit a hat-trick in a 7-5 farewell fiesta at La Bombonera, with Evra, Giggs and Buffon joining the party. (158 chars)\n- Focus keyword: Carlos Tevez farewell match\n- Related: Adios Apache, Messi hat-trick, La Bombonera, Patrice Evra, Boca Juniors legends\n- Schema: NewsArticle + FAQ\n- Interlinks: Evra Manchester United article, both Messi articles, Sports category",
+    "body": "Carlos Tevez did not pick a side at his own farewell. He scored twice for Boca Juniors' legends, twice for his friends, and somehow both teams still lost to him.\n\nThat was the magic of \"Adios Apache\" at La Bombonera on Sunday.\n\nFive years after his final competitive match, Tevez finally got his goodbye. His Friends beat the Boca legends 7-5 in a 12-goal party that felt less like a football match and more like a family reunion.\n\n## A Pitch Full of Football Royalty\n\nLook at the names who turned up for Carlitos.\n\nLionel Messi, Sergio Aguero, Ryan Giggs, Patrice Evra, Wayne Rooney, Gianluigi Buffon, Giorgio Chiellini, Leonardo Bonucci, Rio Ferdinand and Edwin van der Sar lined up for Tevez's Friends.\n\nAcross from them stood Martin Palermo, Juan Roman Riquelme and Gabriel Batistuta in Boca colours.\n\nRoberto Mancini coached one bench. Carlos Bianchi coached the other.\n\nEvery introduction drew a chant. Palermo could not hold back his tears when the Bombonera sang his name.\n\nThis was not a testimonial where legends wave and walk. Everyone came to play, and everyone came to have fun.\n\n## Evra to Giggs, Like Old Times\n\nThe Manchester United reunion produced one of the night's sweetest moments.\n\nEvra found Giggs on the edge of the box. Giggs answered with a cheeky chip that made it look easy.\n\nFor United fans, it was a small time machine. Two old teammates, one familiar combination, zero rust.\n\nEvra had spent the week warning that United could be relegated. On Sunday night, he was simply a friend again, smiling in Buenos Aires.\n\n## Messi Refused to Be a Guest\n\nMessi was supposed to be there to honour Tevez. Instead, he nearly stole the show, as Messi tends to do.\n\nHe opened the scoring from inside the box. He headed in Aguero's cross for his second.\n\nThen Tevez himself set him free, and Messi lifted a delicate chip over the goalkeeper to complete his hat-trick.\n\nThree goals and two assists. Five direct goal contributions in a farewell match.\n\nReports said Messi almost looked embarrassed by his first goal. By the second, he allowed himself a little celebration.\n\nEven at a party, the greatest cannot switch off.\n\n## Palermo, Buffon and the Penalty That Would Not End\n\nThen came the comedy.\n\nPalermo stepped up for a penalty against Buffon. Buffon saved it.\n\nThe referee ordered a retake for leaving his line. Buffon saved that one too.\n\nAgain the referee intervened. At the third attempt, Palermo finally scored.\n\nThe stadium laughed, because everyone understood the joke. In 1999, Palermo famously missed three penalties in one Copa America match against Colombia.\n\nThis time, football gave him a happier ending. Buffon played the villain twice, then let the hero have his moment.\n\nThat was the spirit of the whole night. Competitive enough to be brilliant, generous enough to be kind.\n\n## The Shirt Under the Shirt\n\nBeneath all the laughter sat something deeper.\n\nAfter 10 minutes, Tevez took off his black Boca-inspired shirt and revealed a Diego Maradona jersey underneath.\n\nLater, a tribute video to Maradona played on the big screens. Tevez and many supporters were left in tears, chanting the late legend's name.\n\nThe boy from Fuerte Apache never forgot who came before him. \"El Apache\" carried his neighbourhood, his people and his idol with him to the very end.\n\nA light show traced his journey from that working-class neighbourhood to Boca, Corinthians, West Ham, Manchester United, Manchester City and Juventus.\n\nTwenty-nine titles later, the centre of the pitch read simply: \"Gracias Apache.\"\n\n## \"Not Even in My Wildest Dreams\"\n\nTevez could barely believe the night himself.\n\n\"I never thought this day would come, not even in my wildest dreams,\" he said. \"This is really special; it means so much for me to experience a night like this. I will hold it all in my heart forever.\"\n\nThat is why this farewell worked. It was not built on speeches. It was built on goals, jokes, old friends and a crowd that refused to let him leave quietly.\n\nNobody really defended. Everybody laughed.\n\nAnd for one night, La Bombonera was not a stadium. It was a family reunion where the guest of honour refused to pick a side.\n\nAdios, Apache. Football had fun saying goodbye to you.\n\nMore football from the journal: [why Evra wants Manchester United relegated](https://tushar-auddy.github.io/tushar-website/journal/patrice-evra-wants-manchester-united-relegated-sports-uncensored/), [why 18 December 2022 means even more for Messi now](https://tushar-auddy.github.io/tushar-website/journal/messi-four-years-completing-football-18-december-2022/), and the [Sports stories](https://tushar-auddy.github.io/tushar-website/journal/?category=Sports).",
     "portableBody": [
       {
         "_key": "paragraph-1",
@@ -1572,49 +1593,115 @@
         "_key": "paragraph-45",
         "_type": "block",
         "style": "normal",
-        "markDefs": [],
-        "children": [
+        "markDefs": [
           {
-            "_key": "text-45",
-            "_type": "span",
-            "text": "---",
-            "marks": []
+            "_key": "link-45-2",
+            "_type": "link",
+            "href": "https://tushar-auddy.github.io/tushar-website/journal/patrice-evra-wants-manchester-united-relegated-sports-uncensored/"
+          },
+          {
+            "_key": "link-45-4",
+            "_type": "link",
+            "href": "https://tushar-auddy.github.io/tushar-website/journal/messi-four-years-completing-football-18-december-2022/"
+          },
+          {
+            "_key": "link-45-6",
+            "_type": "link",
+            "href": "https://tushar-auddy.github.io/tushar-website/journal/?category=Sports"
           }
-        ]
-      },
-      {
-        "_key": "paragraph-46",
-        "_type": "block",
-        "style": "normal",
-        "markDefs": [],
+        ],
         "children": [
           {
-            "_key": "text-46",
+            "_key": "text-45-1",
             "_type": "span",
-            "text": "**SEO notes** - Category: Sports - Slug: `carlos-tevez-farewell-match-messi-hat-trick-adios-apache` - Meta title: Carlos Tevez Farewell: Four Goals, Messi Hat-Trick (50 chars) - Meta description: Carlos Tevez scored four goals for both sides as Messi hit a hat-trick in a 7-5 farewell fiesta at La Bombonera, with Evra, Giggs and Buffon joining the party. (158 chars) - Focus keyword: Carlos Tevez farewell match - Related: Adios Apache, Messi hat-trick, La Bombonera, Patrice Evra, Boca Juniors legends - Schema: NewsArticle + FAQ - Interlinks: Evra Manchester United article, both Messi articles, Sports category",
+            "text": "More football from the journal: ",
+            "marks": []
+          },
+          {
+            "_key": "text-45-2",
+            "_type": "span",
+            "text": "why Evra wants Manchester United relegated",
+            "marks": [
+              "link-45-2"
+            ]
+          },
+          {
+            "_key": "text-45-3",
+            "_type": "span",
+            "text": ", ",
+            "marks": []
+          },
+          {
+            "_key": "text-45-4",
+            "_type": "span",
+            "text": "why 18 December 2022 means even more for Messi now",
+            "marks": [
+              "link-45-4"
+            ]
+          },
+          {
+            "_key": "text-45-5",
+            "_type": "span",
+            "text": ", and the ",
+            "marks": []
+          },
+          {
+            "_key": "text-45-6",
+            "_type": "span",
+            "text": "Sports stories",
+            "marks": [
+              "link-45-6"
+            ]
+          },
+          {
+            "_key": "text-45-7",
+            "_type": "span",
+            "text": ".",
             "marks": []
           }
         ]
       }
     ],
     "status": "published",
-    "keywords": [
-      "Carlos Tevez farewell match",
-      "Tevez Messi Evra",
-      "La Bombonera farewell",
-      "Tevez four goals"
-    ],
+    "keywords": {
+      "focus": "Carlos Tevez farewell match",
+      "related": [
+        "Adios Apache",
+        "Messi hat-trick",
+        "La Bombonera",
+        "Patrice Evra",
+        "Boca Juniors legends",
+        "Tevez four goals"
+      ]
+    },
     "schema": {
-      "type": "BlogPosting",
-      "includeFaq": false
+      "type": "NewsArticle",
+      "includeFaq": true
     },
     "seo": {
-      "title": "Carlos Tevez Farewell Match: Four Goals in 7-5 Fiesta",
-      "description": "Carlos Tevez scored for both sides in his farewell match as Messi, Evra, Buffon, Giggs and Aguero turned La Bombonera into a 7-5 celebration.",
-      "socialTitle": "Carlos Tevez Farewell Match: Four Goals in 7-5 Fiesta",
-      "socialDescription": "Carlos Tevez scored for both sides in his farewell match as Messi, Evra, Buffon, Giggs and Aguero turned La Bombonera into a 7-5 celebration."
+      "title": "Carlos Tevez Farewell: Four Goals, Messi Hat-Trick",
+      "description": "Carlos Tevez scored four goals for both sides as Messi hit a hat-trick in a 7-5 farewell fiesta at La Bombonera, with Evra, Giggs and Buffon joining the party.",
+      "socialTitle": "Carlos Tevez Farewell: Four Goals, Messi Hat-Trick",
+      "socialDescription": "Carlos Tevez scored four goals for both sides as Messi hit a hat-trick in a 7-5 farewell fiesta at La Bombonera, with Evra, Giggs and Buffon joining the party."
     },
-    "modifiedAt": "2026-12-21T19:27:00.022Z"
+    "faq": [
+      {
+        "_key": "faq-1",
+        "question": "How many goals did Carlos Tevez score in his farewell match?",
+        "answer": "Carlos Tevez scored four goals in his farewell match at La Bombonera, two for Boca Juniors' legends and two for his Friends team."
+      },
+      {
+        "_key": "faq-2",
+        "question": "What was the score in Carlos Tevez's farewell match?",
+        "answer": "Tevez's Friends beat the Boca Juniors legends 7-5 in the 12-goal farewell match, nicknamed Adios Apache."
+      },
+      {
+        "_key": "faq-3",
+        "question": "Did Messi play in Carlos Tevez's farewell match?",
+        "answer": "Yes. Lionel Messi played for Tevez's Friends alongside Evra, Giggs, Aguero and Buffon, scoring a hat-trick with two assists."
+      }
+    ],
+    "modifiedAt": "2026-12-21T20:45:00.000Z"
   },
   {
     "slug": "patrice-evra-wants-manchester-united-relegated-sports-uncensored",
@@ -5039,7 +5126,7 @@
     "imageAlt": "An open manga manuscript with a pen and the Hokage stone faces on a flat abstract background.",
     "date": "2026-12-20T03:30:00.000Z",
     "readTime": "3 min read",
-    "body": "Twelve years after he put the pen down, Masashi Kishimoto is drawing Naruto again.\n\nAt the Naruto stage at Jump Festa on Saturday, the creator confirmed that *Naruto: Shadow Rising* will be serialised weekly in *Weekly Shonen Jump* in 2027. It will not be an open-ended return, though. Kishimoto expects the run to last about six months.\n\nFor fans who grew up watching Naruto chase recognition from a village that once feared him, that short window is the emotional hook. This is not a reboot. It is the missing chapter before the dream finally comes true.\n\n## Team 7 Is Reuniting Before Naruto Becomes Hokage\n\n*Shadow Rising* is set in a gap in the original story, before Naruto becomes Hokage.\n\nSakura has just become a mother. Sasuke gives Naruto a new nickname. And the three members of Team 7 set out together again on a journey that leads them to a secret connected to the First Hokage.\n\nKishimoto described it, in paraphrase, as a story about Naruto facing an obstacle, winning over the last person who has yet to acknowledge him, and finding his feet again. That last detail matters. Naruto's whole life has been built around being seen, and even on the edge of becoming Hokage, there is apparently one heart he still has to reach.\n\n## Why Kishimoto Came Back After 12 Years\n\nKishimoto was honest about why this almost never happened.\n\nAfter 15 years of weekly serialisation, he said he was completely exhausted by drawing and had largely avoided drawing the manga himself since the original series ended in November 2014.\n\nThe turning point came as the Hollywood live-action *Naruto* film, directed by Destin Daniel Cretton, began moving forward. Over dinner, his first editor, Yahagi, encouraged him to draw Naruto again, even briefly, as a way for the creator to support the adaptation.\n\nKishimoto set himself three conditions. Naruto had to grow. He had to be a genuine protagonist, not a nostalgia cameo. And there had to be a real obstacle or enemy in his path. Once the story gave him all three, he decided he wanted to draw it himself.\n\nHe also admitted the return will not be easy. About 12 years away from drawing Naruto, weaker eyesight for small panel details, and pain in a tendon in his right middle finger may show in the pages. However, he said he intends to give the manga his full energy.\n\n## What Is Still Not Announced\n\nThe exact start date in 2027 has not been announced.\n\nNeither has an exact chapter count, an English simulpub plan, or an India release. The roughly six-month estimate also depends on popularity, according to Kishimoto, so fans should not treat it as a fixed ending date yet.\n\nWhat is confirmed is enough to change the conversation. *Shadow Rising* has passed the magazine's serialisation meeting, it will run weekly, and Kishimoto himself is writing and drawing Naruto's road to the Hokage seat.\n\nAfter 12 years, the boy who once painted the Hokage faces is finally getting the story of how he earned his own.",
+    "body": "Twelve years after he put the pen down, Masashi Kishimoto is drawing Naruto again.\n\nAt the Naruto stage at Jump Festa on Saturday, the creator confirmed that *Naruto: Shadow Rising* will be serialised weekly in *Weekly Shonen Jump* in 2027. It will not be an open-ended return, though. Kishimoto expects the run to last about six months.\n\nFor fans who grew up watching Naruto chase recognition from a village that once feared him, that short window is the emotional hook. This is not a reboot. It is the missing chapter before the dream finally comes true.\n\n## Team 7 Is Reuniting Before Naruto Becomes Hokage\n\n*Shadow Rising* is set in a gap in the original story, before Naruto becomes Hokage.\n\nSakura has just become a mother. Sasuke gives Naruto a new nickname. And the three members of Team 7 set out together again on a journey that leads them to a secret connected to the First Hokage.\n\nKishimoto described it, in paraphrase, as a story about Naruto facing an obstacle, winning over the last person who has yet to acknowledge him, and finding his feet again. That last detail matters. Naruto's whole life has been built around being seen, and even on the edge of becoming Hokage, there is apparently one heart he still has to reach.\n\n## Why Kishimoto Came Back After 12 Years\n\nKishimoto was honest about why this almost never happened.\n\nAfter 15 years of weekly serialisation, he said he was completely exhausted by drawing and had largely avoided drawing the manga himself since the original series ended in November 2014.\n\nThe turning point came as the Hollywood live-action *Naruto* film, directed by Destin Daniel Cretton, began moving forward. Over dinner, his first editor, Yahagi, encouraged him to draw Naruto again, even briefly, as a way for the creator to support the adaptation.\n\nKishimoto set himself three conditions. Naruto had to grow. He had to be a genuine protagonist, not a nostalgia cameo. And there had to be a real obstacle or enemy in his path. Once the story gave him all three, he decided he wanted to draw it himself.\n\nHe also admitted the return will not be easy. About 12 years away from drawing Naruto, weaker eyesight for small panel details, and pain in a tendon in his right middle finger may show in the pages. However, he said he intends to give the manga his full energy.\n\n## What Is Still Not Announced\n\nThe exact start date in 2027 has not been announced.\n\nNeither has an exact chapter count, an English simulpub plan, or an India release. The roughly six-month estimate also depends on popularity, according to Kishimoto, so fans should not treat it as a fixed ending date yet.\n\nWhat is confirmed is enough to change the conversation. *Shadow Rising* has passed the magazine's serialisation meeting, it will run weekly, and Kishimoto himself is writing and drawing Naruto's road to the Hokage seat.\n\nAfter 12 years, the boy who once painted the Hokage faces is finally getting the story of how he earned his own.\n\nShadow Rising was not Jump Festa's only big promise. [Jujutsu Kaisen Season 4 finally has an October 2027 release window](https://tushar-auddy.github.io/tushar-website/journal/jujutsu-kaisen-season-4-october-2027-release-jump-festa/), ending the wait that [yesterday's Jump Festa preview](https://tushar-auddy.github.io/tushar-website/journal/jujutsu-kaisen-season-4-release-date-jump-festa/) said fans were running out of patience with.",
     "portableBody": [
       {
         "_key": "paragraph-1",
@@ -5356,6 +5443,59 @@
             "marks": []
           }
         ]
+      },
+      {
+        "_key": "paragraph-19",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [
+          {
+            "_key": "link-19-2",
+            "_type": "link",
+            "href": "https://tushar-auddy.github.io/tushar-website/journal/jujutsu-kaisen-season-4-october-2027-release-jump-festa/"
+          },
+          {
+            "_key": "link-19-4",
+            "_type": "link",
+            "href": "https://tushar-auddy.github.io/tushar-website/journal/jujutsu-kaisen-season-4-release-date-jump-festa/"
+          }
+        ],
+        "children": [
+          {
+            "_key": "text-19-1",
+            "_type": "span",
+            "text": "Shadow Rising was not Jump Festa's only big promise. ",
+            "marks": []
+          },
+          {
+            "_key": "text-19-2",
+            "_type": "span",
+            "text": "Jujutsu Kaisen Season 4 finally has an October 2027 release window",
+            "marks": [
+              "link-19-2"
+            ]
+          },
+          {
+            "_key": "text-19-3",
+            "_type": "span",
+            "text": ", ending the wait that ",
+            "marks": []
+          },
+          {
+            "_key": "text-19-4",
+            "_type": "span",
+            "text": "yesterday's Jump Festa preview",
+            "marks": [
+              "link-19-4"
+            ]
+          },
+          {
+            "_key": "text-19-5",
+            "_type": "span",
+            "text": " said fans were running out of patience with.",
+            "marks": []
+          }
+        ]
       }
     ],
     "status": "published",
@@ -5397,7 +5537,7 @@
         "answer": "Yes. Kishimoto is writing and drawing Naruto again after about 12 years, with Team 7 reuniting before Naruto becomes Hokage."
       }
     ],
-    "modifiedAt": "2026-12-20T11:29:20.704Z"
+    "modifiedAt": "2026-12-22T17:15:00.000Z"
   },
   {
     "slug": "jujutsu-kaisen-season-4-october-2027-release-jump-festa",
@@ -5408,7 +5548,7 @@
     "imageAlt": "Gojo Satoru and Ryomen Sukuna either side of a cracked clock and barrier colonies on a flat abstract background.",
     "date": "2026-12-19T13:30:00.000Z",
     "readTime": "2 min read",
-    "body": "The wait finally has an end date. Well, almost.\n\nAt Jump Festa on Saturday, *Jujutsu Kaisen* Season 4, *The Culling Game Part 2*, revealed its first full trailer and confirmed an **October 2027** premiere in Japan. After months of \"in production\" and no release window, fans finally have a month to circle on the calendar.\n\nHowever, that circle is still 10 months away.\n\n### What Was Announced at Jump Festa\n\nThe official trailer, released by TOHO Animation after the Jump Festa stage, confirms that Season 4 will air in October 2027. MAPPA returns to animate the sequel, with Takeru Sato directing and Shota Goshozono, who directed Seasons 2 and 3, serving as chief director.\n\nJump Festa also brought casting news: Ami Koshimizu joins as Hana Kurusu, and Miyuki Sawashiro voices Tenshi — Angel. For manga readers, those two names alone say a lot about where the Culling Game is heading, and how much of Gojo's fate now rests in their hands.\n\nThat is the good news. The harder truth is what was not announced: there is still no exact premiere day, no episode count, and no confirmed India or international streaming date in the announcement.\n\nIn other words, the question has changed. It is no longer \"when will Season 4 come?\" It is \"can fans survive another 10 months of waiting?\"\n\n### Why This Wait Feels So Long\n\nSeason 3 ended with the Culling Game only halfway finished. Gojo remained sealed, Tsumiki was trapped, Angel had only just entered the story, and Kenjaku's plan was still unfolding. It was not an ending. It was a door closing in the middle of a sentence.\n\nThat is why October 2027 will feel both like relief and punishment. Relief, because MAPPA has finally committed to a window. Punishment, because by the time Part 2 arrives, it will be around a year and a half after Season 3 ended.\n\nNevertheless, if the extra time means the Sendai Colony fallout, Hakari's chaos, and the road toward freeing Gojo get the animation they deserve, most fans will take the trade. *Jujutsu Kaisen* has never been a series that rewards impatience. It rewards the people still standing when the domain finally opens.\n\nOctober 2027. Start the countdown.\n\nFor the full story of how fans got here, read yesterday's post: [Jujutsu Kaisen Season 4 Has No Release Date, and Fans Are Running Out of Patience](/journal/jujutsu-kaisen-season-4-release-date-jump-festa/).",
+    "body": "The wait finally has an end date. Well, almost.\n\nAt Jump Festa on Saturday, *Jujutsu Kaisen* Season 4, *The Culling Game Part 2*, revealed its first full trailer and confirmed an **October 2027** premiere in Japan. After months of \"in production\" and no release window, fans finally have a month to circle on the calendar.\n\nHowever, that circle is still 10 months away.\n\n### What Was Announced at Jump Festa\n\nThe official trailer, released by TOHO Animation after the Jump Festa stage, confirms that Season 4 will air in October 2027. MAPPA returns to animate the sequel, with Takeru Sato directing and Shota Goshozono, who directed Seasons 2 and 3, serving as chief director.\n\nJump Festa also brought casting news: Ami Koshimizu joins as Hana Kurusu, and Miyuki Sawashiro voices Tenshi — Angel. For manga readers, those two names alone say a lot about where the Culling Game is heading, and how much of Gojo's fate now rests in their hands.\n\nThat is the good news. The harder truth is what was not announced: there is still no exact premiere day, no episode count, and no confirmed India or international streaming date in the announcement.\n\nIn other words, the question has changed. It is no longer \"when will Season 4 come?\" It is \"can fans survive another 10 months of waiting?\"\n\n### Why This Wait Feels So Long\n\nSeason 3 ended with the Culling Game only halfway finished. Gojo remained sealed, Tsumiki was trapped, Angel had only just entered the story, and Kenjaku's plan was still unfolding. It was not an ending. It was a door closing in the middle of a sentence.\n\nThat is why October 2027 will feel both like relief and punishment. Relief, because MAPPA has finally committed to a window. Punishment, because by the time Part 2 arrives, it will be around a year and a half after Season 3 ended.\n\nNevertheless, if the extra time means the Sendai Colony fallout, Hakari's chaos, and the road toward freeing Gojo get the animation they deserve, most fans will take the trade. *Jujutsu Kaisen* has never been a series that rewards impatience. It rewards the people still standing when the domain finally opens.\n\nOctober 2027. Start the countdown.\n\nFor the full story of how fans got here, read yesterday's post: [Jujutsu Kaisen Season 4 Has No Release Date, and Fans Are Running Out of Patience](https://tushar-auddy.github.io/tushar-website/journal/jujutsu-kaisen-season-4-release-date-jump-festa/). Jump Festa had one more comeback in store, too: [Naruto: Shadow Rising will run weekly in 2027](https://tushar-auddy.github.io/tushar-website/journal/naruto-shadow-rising-weekly-serialization-2027-kishimoto/).",
     "portableBody": [
       {
         "_key": "paragraph-1",
@@ -5596,12 +5736,51 @@
         "_key": "paragraph-14",
         "_type": "block",
         "style": "normal",
-        "markDefs": [],
+        "markDefs": [
+          {
+            "_key": "link-14-2",
+            "_type": "link",
+            "href": "https://tushar-auddy.github.io/tushar-website/journal/jujutsu-kaisen-season-4-release-date-jump-festa/"
+          },
+          {
+            "_key": "link-14-4",
+            "_type": "link",
+            "href": "https://tushar-auddy.github.io/tushar-website/journal/naruto-shadow-rising-weekly-serialization-2027-kishimoto/"
+          }
+        ],
         "children": [
           {
-            "_key": "text-14",
+            "_key": "text-14-1",
             "_type": "span",
-            "text": "For the full story of how fans got here, read yesterday's post: [Jujutsu Kaisen Season 4 Has No Release Date, and Fans Are Running Out of Patience](/journal/jujutsu-kaisen-season-4-release-date-jump-festa/).",
+            "text": "For the full story of how fans got here, read yesterday's post: ",
+            "marks": []
+          },
+          {
+            "_key": "text-14-2",
+            "_type": "span",
+            "text": "Jujutsu Kaisen Season 4 Has No Release Date, and Fans Are Running Out of Patience",
+            "marks": [
+              "link-14-2"
+            ]
+          },
+          {
+            "_key": "text-14-3",
+            "_type": "span",
+            "text": ". Jump Festa had one more comeback in store, too: ",
+            "marks": []
+          },
+          {
+            "_key": "text-14-4",
+            "_type": "span",
+            "text": "Naruto: Shadow Rising will run weekly in 2027",
+            "marks": [
+              "link-14-4"
+            ]
+          },
+          {
+            "_key": "text-14-5",
+            "_type": "span",
+            "text": ".",
             "marks": []
           }
         ]
@@ -5630,7 +5809,7 @@
       "socialTitle": "Jujutsu Kaisen Season 4 Release: October 2027 Confirmed",
       "socialDescription": "Jujutsu Kaisen Season 4 premieres in October 2027 in Japan, MAPPA confirmed at Jump Festa. Exact day, episode count and India streaming are still to come."
     },
-    "modifiedAt": "2026-12-20T11:29:20.702Z",
+    "modifiedAt": "2026-12-22T17:15:00.000Z",
     "faq": [
       {
         "_key": "faq-1",
@@ -5658,7 +5837,7 @@
     "imageAlt": "A steaming mug of masala hot chocolate surrounded by bowls of cinnamon sticks, cardamom pods, black peppercorns, star anise and cocoa on a flat colourful background.",
     "date": "2026-12-19T07:30:00.000Z",
     "readTime": "3 min read",
-    "body": "India has a simple rule for winter drinks: if it is hot, it deserves masala. We put ginger and cardamom in chai, black pepper in rasam, and cinnamon in almost everything that comes out of a kitchen between December and January. So why, for so many years, have we accepted hot chocolate exactly as it arrived from the West — sweet, milky, and honestly a little boring?\n\nThis Christmas week, spiced hot chocolate is quietly becoming the cozy drink of the season. The idea is simple and very Indian at heart: real chocolate and cocoa for depth, cinnamon, ginger, cardamom and a pinch of black pepper for warmth. The result is not just a drink. It is a blanket in a mug.\n\n## Why Masala and Chocolate Belong Together\n\nWhat really gets the attention of anyone who tries it is the balance. Plain hot chocolate can be cloying after four sips. The spices fix that. Cinnamon adds sweetness without more sugar, cardamom brings that unmistakable festive perfume, ginger leaves a gentle heat at the back of the throat, and black pepper does what it does in every great Indian recipe — it wakes everything else up.\n\nNevertheless, the secret is restraint. This is not garam masala in a mug, and it should never taste like curry. The spices should whisper behind the chocolate, the way they do in a good masala chai, so that the last sip feels warmer than the first.\n\n## The Recipe: Masala Hot Chocolate for Two\n\n**You will need:**\n- 500 ml full-cream milk\n- 100 g dark chocolate (60–70%), roughly chopped\n- 2 tablespoons cocoa powder\n- 2 tablespoons sugar or grated jaggery, adjust to taste\n- 1 small cinnamon stick\n- 3 green cardamom pods, lightly crushed\n- 1 teaspoon freshly grated ginger\n- A pinch of freshly ground black pepper\n- A pinch of salt\n- Whipped cream or marshmallows, to serve (optional)\n\n**Method:**\n1. Pour the milk into a saucepan and add the cinnamon, cardamom, ginger and black pepper. Heat on a low flame until it is steaming and fragrant, about 5 minutes. Do not let it boil hard.\n2. Whisk the cocoa powder, sugar and salt with a splash of the warm milk in a small bowl until smooth. This stops lumps from forming.\n3. Pour the cocoa mixture back into the pan, add the chopped chocolate, and whisk gently until everything melts into a glossy, slightly thick drink.\n4. Strain into two mugs to remove the whole spices. Top with whipped cream, a dusting of cocoa, or marshmallows if you are feeling festive.\n\nThe whole thing takes about 10 minutes, which is exactly the point. Cozy should never feel like work.\n\n## Five Twists to Try All Winter\n\n**1. Nolen Gur Hot Chocolate:** Replace the sugar with date palm jaggery for a smoky, caramel-like sweetness that tastes like a Bengali winter evening.\n\n**2. Filter Coffee Mocha:** Add a shot of strong filter coffee decoction. Chocolate, coffee and cardamom together taste like a café and a home kitchen shaking hands.\n\n**3. Chilli Chocolate:** Add a tiny pinch of red chilli powder with the black pepper. The heat arrives late, after the sweetness, and it is addictive.\n\n**4. Coconut Vegan Version:** Swap the milk for coconut milk and skip the cream. The spices love coconut, and the drink stays rich without dairy.\n\n**5. Haldi Golden Chocolate:** Whisk in half a teaspoon of turmeric with the cocoa. It sounds unusual, but the earthy warmth works beautifully on a sore-throat kind of evening.\n\n## A Small Drink With a Big Feeling\n\nDecember in India is a strange, lovely season. Half the country is pulling out sweaters it will wear for three weeks, Christmas cakes are appearing in every bakery, and evenings suddenly feel made for staying in. A mug of masala hot chocolate fits that mood perfectly: familiar enough to feel like home, new enough to feel like a treat.\n\nSo this week, before the year ends, skip the plain packet mix. Melt real chocolate, crush three cardamom pods, and let your kitchen smell like winter. Some recipes feed you. This one hugs you back.",
+    "body": "India has a simple rule for winter drinks: if it is hot, it deserves masala. We put ginger and cardamom in chai, black pepper in rasam, and cinnamon in almost everything that comes out of a kitchen between December and January. So why, for so many years, have we accepted hot chocolate exactly as it arrived from the West — sweet, milky, and honestly a little boring?\n\nThis Christmas week, spiced hot chocolate is quietly becoming the cozy drink of the season. The idea is simple and very Indian at heart: real chocolate and cocoa for depth, cinnamon, ginger, cardamom and a pinch of black pepper for warmth. The result is not just a drink. It is a blanket in a mug.\n\n## Why Masala and Chocolate Belong Together\n\nWhat really gets the attention of anyone who tries it is the balance. Plain hot chocolate can be cloying after four sips. The spices fix that. Cinnamon adds sweetness without more sugar, cardamom brings that unmistakable festive perfume, ginger leaves a gentle heat at the back of the throat, and black pepper does what it does in every great Indian recipe — it wakes everything else up.\n\nNevertheless, the secret is restraint. This is not garam masala in a mug, and it should never taste like curry. The spices should whisper behind the chocolate, the way they do in a good masala chai, so that the last sip feels warmer than the first.\n\n## The Recipe: Masala Hot Chocolate for Two\n\n**You will need:**\n- 500 ml full-cream milk\n- 100 g dark chocolate (60–70%), roughly chopped\n- 2 tablespoons cocoa powder\n- 2 tablespoons sugar or grated jaggery, adjust to taste\n- 1 small cinnamon stick\n- 3 green cardamom pods, lightly crushed\n- 1 teaspoon freshly grated ginger\n- A pinch of freshly ground black pepper\n- A pinch of salt\n- Whipped cream or marshmallows, to serve (optional)\n\n**Method:**\n1. Pour the milk into a saucepan and add the cinnamon, cardamom, ginger and black pepper. Heat on a low flame until it is steaming and fragrant, about 5 minutes. Do not let it boil hard.\n2. Whisk the cocoa powder, sugar and salt with a splash of the warm milk in a small bowl until smooth. This stops lumps from forming.\n3. Pour the cocoa mixture back into the pan, add the chopped chocolate, and whisk gently until everything melts into a glossy, slightly thick drink.\n4. Strain into two mugs to remove the whole spices. Top with whipped cream, a dusting of cocoa, or marshmallows if you are feeling festive.\n\nThe whole thing takes about 10 minutes, which is exactly the point. Cozy should never feel like work.\n\n## Five Twists to Try All Winter\n\n**1. Nolen Gur Hot Chocolate:** Replace the sugar with date palm jaggery for a smoky, caramel-like sweetness that tastes like a Bengali winter evening.\n\n**2. Filter Coffee Mocha:** Add a shot of strong filter coffee decoction. Chocolate, coffee and cardamom together taste like a café and a home kitchen shaking hands.\n\n**3. Chilli Chocolate:** Add a tiny pinch of red chilli powder with the black pepper. The heat arrives late, after the sweetness, and it is addictive.\n\n**4. Coconut Vegan Version:** Swap the milk for coconut milk and skip the cream. The spices love coconut, and the drink stays rich without dairy.\n\n**5. Haldi Golden Chocolate:** Whisk in half a teaspoon of turmeric with the cocoa. It sounds unusual, but the earthy warmth works beautifully on a sore-throat kind of evening.\n\n## A Small Drink With a Big Feeling\n\nDecember in India is a strange, lovely season. Half the country is pulling out sweaters it will wear for three weeks, Christmas cakes are appearing in every bakery, and evenings suddenly feel made for staying in. A mug of masala hot chocolate fits that mood perfectly: familiar enough to feel like home, new enough to feel like a treat.\n\nSo this week, before the year ends, skip the plain packet mix. Melt real chocolate, crush three cardamom pods, and let your kitchen smell like winter. Some recipes feed you. This one hugs you back.\n\nMore winter reading from the journal: [why 18 December 2022 means even more for Messi now](https://tushar-auddy.github.io/tushar-website/journal/messi-four-years-completing-football-18-december-2022/), the [Avengers: Doomsday split between global and Indian critics](https://tushar-auddy.github.io/tushar-website/journal/avengers-doomsday-indian-critics-robert-downey-jr-second-chance/), and the [Lifestyle stories](https://tushar-auddy.github.io/tushar-website/journal/?category=Lifestyle).",
     "portableBody": [
       {
         "_key": "paragraph-1",
@@ -5911,6 +6090,78 @@
             "marks": []
           }
         ]
+      },
+      {
+        "_key": "paragraph-19",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [
+          {
+            "_key": "link-19-2",
+            "_type": "link",
+            "href": "https://tushar-auddy.github.io/tushar-website/journal/messi-four-years-completing-football-18-december-2022/"
+          },
+          {
+            "_key": "link-19-4",
+            "_type": "link",
+            "href": "https://tushar-auddy.github.io/tushar-website/journal/avengers-doomsday-indian-critics-robert-downey-jr-second-chance/"
+          },
+          {
+            "_key": "link-19-6",
+            "_type": "link",
+            "href": "https://tushar-auddy.github.io/tushar-website/journal/?category=Lifestyle"
+          }
+        ],
+        "children": [
+          {
+            "_key": "text-19-1",
+            "_type": "span",
+            "text": "More winter reading from the journal: ",
+            "marks": []
+          },
+          {
+            "_key": "text-19-2",
+            "_type": "span",
+            "text": "why 18 December 2022 means even more for Messi now",
+            "marks": [
+              "link-19-2"
+            ]
+          },
+          {
+            "_key": "text-19-3",
+            "_type": "span",
+            "text": ", the ",
+            "marks": []
+          },
+          {
+            "_key": "text-19-4",
+            "_type": "span",
+            "text": "Avengers: Doomsday split between global and Indian critics",
+            "marks": [
+              "link-19-4"
+            ]
+          },
+          {
+            "_key": "text-19-5",
+            "_type": "span",
+            "text": ", and the ",
+            "marks": []
+          },
+          {
+            "_key": "text-19-6",
+            "_type": "span",
+            "text": "Lifestyle stories",
+            "marks": [
+              "link-19-6"
+            ]
+          },
+          {
+            "_key": "text-19-7",
+            "_type": "span",
+            "text": ".",
+            "marks": []
+          }
+        ]
       }
     ],
     "status": "published",
@@ -5951,7 +6202,7 @@
         "answer": "No. Heat the milk with the spices on a low flame until steaming and fragrant, about five minutes, without letting it boil hard."
       }
     ],
-    "modifiedAt": "2026-12-19T09:39:25.806Z"
+    "modifiedAt": "2026-12-22T17:15:00.000Z"
   },
   {
     "slug": "whatsapp-zaps-snapchat-12-second-photos-vanish",
